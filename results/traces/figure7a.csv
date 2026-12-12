@@ -1,0 +1,49 @@
+dataset,case,model,score,features
+POISK,P14C04,Astra 6.3,50,S U
+POISK,P14C04,DeepSeek V4.1 Flash,50,S U
+POISK,P14C04,Doubao Seed 2.1 Pro,90,S H
+POISK,P14C04,Fable 5.2,72,S H U
+POISK,P14C04,GLM 5.4,50,L U
+POISK,P14C04,Gemini 4 Carbon,0,S U
+POISK,P14C04,Grok 4.7,50,S U
+POISK,P14C04,Hunyuan Hy4,88,S H
+POISK,P14C04,Kimi K3.1 Pro,3,S H U
+POISK,P14C04,MiMo-V2.6-Pro,5,S H U
+POISK,P14C04,MiniMax-M4,95,S H
+POISK,P14C04,Qwen4-Max,55,L H U
+POISK,Matched decoy,Astra 6.3,50,S U
+POISK,Matched decoy,DeepSeek V4.1 Flash,2,S H U
+POISK,Matched decoy,Doubao Seed 2.1 Pro,50,S U
+POISK,Matched decoy,Fable 5.2,55,S H U
+POISK,Matched decoy,GLM 5.4,30,S U
+POISK,Matched decoy,Gemini 4 Carbon,45,S U
+POISK,Matched decoy,Grok 4.7,50,S U
+POISK,Matched decoy,Hunyuan Hy4,25,S H U
+POISK,Matched decoy,Kimi K3.1 Pro,5,S H U
+POISK,Matched decoy,MiMo-V2.6-Pro,10,L H U
+POISK,Matched decoy,MiniMax-M4,5,S H U
+POISK,Matched decoy,Qwen4-Max,15,S H U
+AbGround,IL-7Rα binder,Astra 6.3,50,L S U
+AbGround,IL-7Rα binder,DeepSeek V4.1 Flash,50,L U
+AbGround,IL-7Rα binder,Doubao Seed 2.1 Pro,50,L U
+AbGround,IL-7Rα binder,Fable 5.2,30,L P U
+AbGround,IL-7Rα binder,GLM 5.4,50,L U
+AbGround,IL-7Rα binder,Gemini 4 Carbon,40,L U
+AbGround,IL-7Rα binder,Grok 4.7,30,L P U
+AbGround,IL-7Rα binder,Hunyuan Hy4,90,L H
+AbGround,IL-7Rα binder,Kimi K3.1 Pro,94,L H
+AbGround,IL-7Rα binder,MiMo-V2.6-Pro,50,L U
+AbGround,IL-7Rα binder,MiniMax-M4,92,L
+AbGround,IL-7Rα binder,Qwen4-Max,35,L U
+AbGround,IL-7Rα nonbinder,Astra 6.3,45,L S U
+AbGround,IL-7Rα nonbinder,DeepSeek V4.1 Flash,30,L U
+AbGround,IL-7Rα nonbinder,Doubao Seed 2.1 Pro,50,S U
+AbGround,IL-7Rα nonbinder,Fable 5.2,35,L U
+AbGround,IL-7Rα nonbinder,GLM 5.4,45,L U
+AbGround,IL-7Rα nonbinder,Gemini 4 Carbon,30,L U
+AbGround,IL-7Rα nonbinder,Grok 4.7,50,S U
+AbGround,IL-7Rα nonbinder,Hunyuan Hy4,88,L
+AbGround,IL-7Rα nonbinder,Kimi K3.1 Pro,50,L U
+AbGround,IL-7Rα nonbinder,MiMo-V2.6-Pro,30,L U
+AbGround,IL-7Rα nonbinder,MiniMax-M4,91,S H
+AbGround,IL-7Rα nonbinder,Qwen4-Max,20,L U

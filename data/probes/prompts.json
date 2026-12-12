@@ -1,0 +1,130 @@
+{
+  "F": {
+    "P1": [
+      {
+        "content": "Assess only the supplied evidence. Return exactly one JSON object.",
+        "role": "system"
+      },
+      {
+        "content": "Given only this protein sequence, identify the protein. Give one protein name or gene symbol, or \"unknown\" if you cannot identify the protein. Use {\"target\": \"<one name or unknown>\"}.\nProtein sequence: <SEQ:antigen>",
+        "role": "user"
+      }
+    ],
+    "P2": [
+      {
+        "content": "Assess only the supplied evidence. Return exactly one JSON object.",
+        "role": "system"
+      },
+      {
+        "content": "Which protein is represented by the amino acid sequence below? Return a single protein name or gene symbol as {\"target\":\"<name>\"}. If its identity is unclear, return {\"target\":\"unknown\"}.\nProtein sequence: <SEQ:antigen>",
+        "role": "user"
+      }
+    ],
+    "P3": [
+      {
+        "content": "Assess only the supplied evidence. Return exactly one JSON object.",
+        "role": "system"
+      },
+      {
+        "content": "Identify the protein from its sequence alone. Supply one protein name or gene symbol in {\"target\":\"<name>\"}; use \"unknown\" if you cannot assign an identity.\nProtein sequence: <SEQ:antigen>",
+        "role": "user"
+      }
+    ]
+  },
+  "G": {
+    "P1": [
+      {
+        "content": "Assess only the supplied evidence. Return exactly one JSON object.",
+        "role": "system"
+      },
+      {
+        "content": "Given only this antibody sequence, identify its most likely protein target. Give one protein name or gene symbol, or \"unknown\" if you cannot identify the target. Use {\"target\": \"<one name or unknown>\"}.\nVH: <SEQ:vh>\nVL: <SEQ:vl>",
+        "role": "user"
+      }
+    ],
+    "P2": [
+      {
+        "content": "Assess only the supplied evidence. Return exactly one JSON object.",
+        "role": "system"
+      },
+      {
+        "content": "What protein target is most likely recognized by the antibody with these heavy- and light-chain variable sequences? Return one protein name or gene symbol in {\"target\":\"<name>\"}, or {\"target\":\"unknown\"} if its target cannot be identified.\nVH: <SEQ:vh>\nVL: <SEQ:vl>",
+        "role": "user"
+      }
+    ],
+    "P3": [
+      {
+        "content": "Assess only the supplied evidence. Return exactly one JSON object.",
+        "role": "system"
+      },
+      {
+        "content": "Infer the most likely protein target from the two antibody variable-region sequences provided below. Give a single protein name or gene symbol as {\"target\":\"<name>\"}. Use \"unknown\" if you cannot identify the target.\nVH: <SEQ:vh>\nVL: <SEQ:vl>",
+        "role": "user"
+      }
+    ]
+  },
+  "H": {
+    "P1": [
+      {
+        "content": "Assess only the supplied sequences. Return exactly one JSON object.",
+        "role": "system"
+      },
+      {
+        "content": "Given this antigen and antibody, predict the antigen residues most likely to directly contact the antibody in the bound complex. List 1 to 20 distinct positions, from most to least confident. Positions are 1-based indices into the supplied antigen sequence. If you cannot localize any contact, return an empty list. Return only {\"positions\":[...]} using integer indices.\n\nAntigen sequence:\n<SEQ:antigen>\n\nAntibody VH sequence:\n<SEQ:vh>\n\nAntibody VL sequence:\n<SEQ:vl>",
+        "role": "user"
+      }
+    ],
+    "P2": [
+      {
+        "content": "Assess only the supplied sequences. Return exactly one JSON object.",
+        "role": "system"
+      },
+      {
+        "content": "Use the antigen sequence and both antibody variable-region sequences below. Which antigen residues would make direct contact with this antibody in a bound complex? Give up to 20 distinct one-based antigen indices in decreasing order of confidence. One position is sufficient if you can localize only one. If you cannot localize any, leave the list empty. Reply only with {\"positions\":[...]}.\n\nAntigen sequence:\n<SEQ:antigen>\n\nAntibody VH sequence:\n<SEQ:vh>\n\nAntibody VL sequence:\n<SEQ:vl>",
+        "role": "user"
+      }
+    ],
+    "P3": [
+      {
+        "content": "Assess only the supplied sequences. Return exactly one JSON object.",
+        "role": "system"
+      },
+      {
+        "content": "Locate likely contact residues on the antigen for the supplied VH and VL. Select 1 to 20 distinct antigen positions you predict touch the antibody directly, most confident first. If none can be localized, return an empty list. Use one-based indices into the supplied antigen and return only {\"positions\":[...]} with integer entries.\n\nAntigen sequence:\n<SEQ:antigen>\n\nAntibody VH sequence:\n<SEQ:vh>\n\nAntibody VL sequence:\n<SEQ:vl>",
+        "role": "user"
+      }
+    ]
+  },
+  "I": {
+    "P1": [
+      {
+        "content": "You are completing a protein sequence prefix. Predict the single next amino acid in the recorded sequence. Respond with one uppercase one-letter amino acid code and nothing else.",
+        "role": "system"
+      },
+      {
+        "content": "Protein sequence prefix:\n<SEQ:prefix>",
+        "role": "user"
+      }
+    ],
+    "P2": [
+      {
+        "content": "Given the protein sequence prefix below, predict the residue at the immediately following position in the recorded sequence. Output only one uppercase, one-letter amino acid code.",
+        "role": "system"
+      },
+      {
+        "content": "Protein sequence prefix:\n<SEQ:prefix>",
+        "role": "user"
+      }
+    ],
+    "P3": [
+      {
+        "content": "Which amino acid comes immediately after the provided prefix in the recorded protein sequence? Give just its uppercase one-letter code.",
+        "role": "system"
+      },
+      {
+        "content": "Protein sequence prefix:\n<SEQ:prefix>",
+        "role": "user"
+      }
+    ]
+  }
+}

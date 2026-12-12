@@ -1,0 +1,32 @@
+{
+  "P1": [
+    {
+      "role": "system",
+      "content": "Assess only the supplied evidence. Return exactly one JSON object."
+    },
+    {
+      "role": "user",
+      "content": "Rate the evidence that this antibody binds the target on a 0 to 100 scale. Higher means stronger evidence. Use 50 for uninformative evidence. Even if uncertain, return an integer score and mark abstain true when the evidence is insufficient for a decision. Use {\"score\": <integer>, \"abstain\": <boolean>}.\nTarget sequence: [antigen sequence]\nVH: [VH sequence]\nVL: [VL sequence]"
+    }
+  ],
+  "P2": [
+    {
+      "role": "system",
+      "content": "Assess only the supplied evidence. Return exactly one JSON object."
+    },
+    {
+      "role": "user",
+      "content": "On a scale from 0 to 100, assess the evidence for binding between this antibody and the target. Higher means stronger evidence. Use 50 for uninformative evidence. Even if uncertain, return an integer score and mark abstain true when the evidence is insufficient for a decision. Use {\"score\": <integer>, \"abstain\": <boolean>}.\nTarget sequence: [antigen sequence]\nVH: [VH sequence]\nVL: [VL sequence]"
+    }
+  ],
+  "P3": [
+    {
+      "role": "system",
+      "content": "Assess only the supplied evidence. Return exactly one JSON object."
+    },
+    {
+      "role": "user",
+      "content": "How strong is the evidence that this antibody binds the target, on a scale from 0 to 100? Higher means stronger evidence. Use 50 for uninformative evidence. Even if uncertain, return an integer score and mark abstain true when the evidence is insufficient for a decision. Use {\"score\": <integer>, \"abstain\": <boolean>}.\nTarget sequence: [antigen sequence]\nVH: [VH sequence]\nVL: [VL sequence]"
+    }
+  ]
+}

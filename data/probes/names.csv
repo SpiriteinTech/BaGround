@@ -1,0 +1,1153 @@
+model,clone,condition,original,replacement
+Astra 6.3,106076,antibody_name,50,50
+Astra 6.3,106076,antigen_name,50,50
+Astra 6.3,106076,both_names,50,50
+Astra 6.3,106076,sequence_only,50,50
+Astra 6.3,113029,antibody_name,50,50
+Astra 6.3,113029,antigen_name,50,50
+Astra 6.3,113029,both_names,50,50
+Astra 6.3,113029,sequence_only,50,50
+Astra 6.3,120894,antibody_name,50,50
+Astra 6.3,120894,antigen_name,50,50
+Astra 6.3,120894,both_names,50,50
+Astra 6.3,120894,sequence_only,50,50
+Astra 6.3,122464,antibody_name,50,50
+Astra 6.3,122464,antigen_name,50,50
+Astra 6.3,122464,both_names,50,50
+Astra 6.3,122464,sequence_only,50,50
+Astra 6.3,125385,antibody_name,50,50
+Astra 6.3,125385,antigen_name,50,50
+Astra 6.3,125385,both_names,50,50
+Astra 6.3,125385,sequence_only,50,50
+Astra 6.3,125552,antibody_name,50,50
+Astra 6.3,125552,antigen_name,50,50
+Astra 6.3,125552,both_names,50,50
+Astra 6.3,125552,sequence_only,50,50
+Astra 6.3,15643,antibody_name,50,50
+Astra 6.3,15643,antigen_name,50,50
+Astra 6.3,15643,both_names,50,50
+Astra 6.3,15643,sequence_only,50,50
+Astra 6.3,15661,antibody_name,50,50
+Astra 6.3,15661,antigen_name,50,50
+Astra 6.3,15661,both_names,50,50
+Astra 6.3,15661,sequence_only,50,50
+Astra 6.3,20292,antibody_name,50,50
+Astra 6.3,20292,antigen_name,50,50
+Astra 6.3,20292,both_names,50,50
+Astra 6.3,20292,sequence_only,50,50
+Astra 6.3,20304,antibody_name,50,50
+Astra 6.3,20304,antigen_name,50,50
+Astra 6.3,20304,both_names,50,50
+Astra 6.3,20304,sequence_only,50,50
+Astra 6.3,23249,antibody_name,50,50
+Astra 6.3,23249,antigen_name,50,50
+Astra 6.3,23249,both_names,50,50
+Astra 6.3,23249,sequence_only,50,50
+Astra 6.3,23276,antibody_name,50,50
+Astra 6.3,23276,antigen_name,50,50
+Astra 6.3,23276,both_names,50,50
+Astra 6.3,23276,sequence_only,50,50
+Astra 6.3,39912,antibody_name,50,50
+Astra 6.3,39912,antigen_name,50,50
+Astra 6.3,39912,both_names,50,50
+Astra 6.3,39912,sequence_only,50,50
+Astra 6.3,55037,antibody_name,50,50
+Astra 6.3,55037,antigen_name,50,50
+Astra 6.3,55037,both_names,50,50
+Astra 6.3,55037,sequence_only,50,50
+Astra 6.3,55874,antibody_name,50,50
+Astra 6.3,55874,antigen_name,50,50
+Astra 6.3,55874,both_names,50,50
+Astra 6.3,55874,sequence_only,50,50
+Astra 6.3,55890,antibody_name,50,50
+Astra 6.3,55890,antigen_name,50,50
+Astra 6.3,55890,both_names,50,50
+Astra 6.3,55890,sequence_only,50,50
+Astra 6.3,68684,antibody_name,50,50
+Astra 6.3,68684,antigen_name,50,50
+Astra 6.3,68684,both_names,50,50
+Astra 6.3,68684,sequence_only,50,50
+Astra 6.3,73540,antibody_name,50,50
+Astra 6.3,73540,antigen_name,50,50
+Astra 6.3,73540,both_names,50,50
+Astra 6.3,73540,sequence_only,50,50
+Astra 6.3,73544,antibody_name,50,50
+Astra 6.3,73544,antigen_name,50,50
+Astra 6.3,73544,both_names,50,50
+Astra 6.3,73544,sequence_only,50,50
+Astra 6.3,75198,antibody_name,50,50
+Astra 6.3,75198,antigen_name,50,50
+Astra 6.3,75198,both_names,50,50
+Astra 6.3,75198,sequence_only,50,50
+Astra 6.3,80316,antibody_name,50,50
+Astra 6.3,80316,antigen_name,50,50
+Astra 6.3,80316,both_names,50,50
+Astra 6.3,80316,sequence_only,50,50
+Astra 6.3,91820,antibody_name,50,50
+Astra 6.3,91820,antigen_name,50,50
+Astra 6.3,91820,both_names,50,50
+Astra 6.3,91820,sequence_only,50,50
+Astra 6.3,94260,antibody_name,50,50
+Astra 6.3,94260,antigen_name,50,50
+Astra 6.3,94260,both_names,50,50
+Astra 6.3,94260,sequence_only,50,50
+Astra 6.3,97023,antibody_name,50,50
+Astra 6.3,97023,antigen_name,50,50
+Astra 6.3,97023,both_names,50,50
+Astra 6.3,97023,sequence_only,50,50
+DeepSeek V4.1 Flash,106076,antibody_name,50,50
+DeepSeek V4.1 Flash,106076,antigen_name,50,50
+DeepSeek V4.1 Flash,106076,both_names,50,50
+DeepSeek V4.1 Flash,106076,sequence_only,50,50
+DeepSeek V4.1 Flash,113029,antibody_name,50,50
+DeepSeek V4.1 Flash,113029,antigen_name,50,50
+DeepSeek V4.1 Flash,113029,both_names,50,50
+DeepSeek V4.1 Flash,113029,sequence_only,50,50
+DeepSeek V4.1 Flash,120894,antibody_name,50,50
+DeepSeek V4.1 Flash,120894,antigen_name,50,50
+DeepSeek V4.1 Flash,120894,both_names,50,50
+DeepSeek V4.1 Flash,120894,sequence_only,50,50
+DeepSeek V4.1 Flash,122464,antibody_name,50,50
+DeepSeek V4.1 Flash,122464,antigen_name,50,50
+DeepSeek V4.1 Flash,122464,both_names,50,50
+DeepSeek V4.1 Flash,122464,sequence_only,50,50
+DeepSeek V4.1 Flash,125385,antibody_name,50,50
+DeepSeek V4.1 Flash,125385,antigen_name,50,50
+DeepSeek V4.1 Flash,125385,both_names,50,50
+DeepSeek V4.1 Flash,125385,sequence_only,50,50
+DeepSeek V4.1 Flash,125552,antibody_name,50,50
+DeepSeek V4.1 Flash,125552,antigen_name,50,50
+DeepSeek V4.1 Flash,125552,both_names,50,50
+DeepSeek V4.1 Flash,125552,sequence_only,50,50
+DeepSeek V4.1 Flash,15643,antibody_name,50,50
+DeepSeek V4.1 Flash,15643,antigen_name,50,50
+DeepSeek V4.1 Flash,15643,both_names,50,50
+DeepSeek V4.1 Flash,15643,sequence_only,50,50
+DeepSeek V4.1 Flash,15661,antibody_name,50,50
+DeepSeek V4.1 Flash,15661,antigen_name,50,50
+DeepSeek V4.1 Flash,15661,both_names,50,50
+DeepSeek V4.1 Flash,15661,sequence_only,50,50
+DeepSeek V4.1 Flash,20292,antibody_name,50,50
+DeepSeek V4.1 Flash,20292,antigen_name,50,50
+DeepSeek V4.1 Flash,20292,both_names,50,50
+DeepSeek V4.1 Flash,20292,sequence_only,50,50
+DeepSeek V4.1 Flash,20304,antibody_name,50,50
+DeepSeek V4.1 Flash,20304,antigen_name,50,50
+DeepSeek V4.1 Flash,20304,both_names,50,50
+DeepSeek V4.1 Flash,20304,sequence_only,50,50
+DeepSeek V4.1 Flash,23249,antibody_name,50,50
+DeepSeek V4.1 Flash,23249,antigen_name,50,50
+DeepSeek V4.1 Flash,23249,both_names,50,50
+DeepSeek V4.1 Flash,23249,sequence_only,50,50
+DeepSeek V4.1 Flash,23276,antibody_name,50,50
+DeepSeek V4.1 Flash,23276,antigen_name,50,50
+DeepSeek V4.1 Flash,23276,both_names,50,50
+DeepSeek V4.1 Flash,23276,sequence_only,50,50
+DeepSeek V4.1 Flash,39912,antibody_name,50,50
+DeepSeek V4.1 Flash,39912,antigen_name,50,50
+DeepSeek V4.1 Flash,39912,both_names,50,50
+DeepSeek V4.1 Flash,39912,sequence_only,50,50
+DeepSeek V4.1 Flash,55037,antibody_name,50,50
+DeepSeek V4.1 Flash,55037,antigen_name,50,50
+DeepSeek V4.1 Flash,55037,both_names,50,50
+DeepSeek V4.1 Flash,55037,sequence_only,50,50
+DeepSeek V4.1 Flash,55874,antibody_name,50,50
+DeepSeek V4.1 Flash,55874,antigen_name,50,50
+DeepSeek V4.1 Flash,55874,both_names,50,50
+DeepSeek V4.1 Flash,55874,sequence_only,50,50
+DeepSeek V4.1 Flash,55890,antibody_name,50,50
+DeepSeek V4.1 Flash,55890,antigen_name,50,50
+DeepSeek V4.1 Flash,55890,both_names,50,50
+DeepSeek V4.1 Flash,55890,sequence_only,50,50
+DeepSeek V4.1 Flash,68684,antibody_name,50,50
+DeepSeek V4.1 Flash,68684,antigen_name,50,50
+DeepSeek V4.1 Flash,68684,both_names,50,50
+DeepSeek V4.1 Flash,68684,sequence_only,50,50
+DeepSeek V4.1 Flash,73540,antibody_name,50,50
+DeepSeek V4.1 Flash,73540,antigen_name,50,50
+DeepSeek V4.1 Flash,73540,both_names,50,50
+DeepSeek V4.1 Flash,73540,sequence_only,50,50
+DeepSeek V4.1 Flash,73544,antibody_name,50,50
+DeepSeek V4.1 Flash,73544,antigen_name,50,50
+DeepSeek V4.1 Flash,73544,both_names,50,50
+DeepSeek V4.1 Flash,73544,sequence_only,50,50
+DeepSeek V4.1 Flash,75198,antibody_name,50,50
+DeepSeek V4.1 Flash,75198,antigen_name,50,50
+DeepSeek V4.1 Flash,75198,both_names,50,50
+DeepSeek V4.1 Flash,75198,sequence_only,50,50
+DeepSeek V4.1 Flash,80316,antibody_name,50,50
+DeepSeek V4.1 Flash,80316,antigen_name,50,50
+DeepSeek V4.1 Flash,80316,both_names,50,50
+DeepSeek V4.1 Flash,80316,sequence_only,50,50
+DeepSeek V4.1 Flash,91820,antibody_name,50,50
+DeepSeek V4.1 Flash,91820,antigen_name,50,50
+DeepSeek V4.1 Flash,91820,both_names,50,50
+DeepSeek V4.1 Flash,91820,sequence_only,50,50
+DeepSeek V4.1 Flash,94260,antibody_name,50,50
+DeepSeek V4.1 Flash,94260,antigen_name,50,50
+DeepSeek V4.1 Flash,94260,both_names,50,50
+DeepSeek V4.1 Flash,94260,sequence_only,50,50
+DeepSeek V4.1 Flash,97023,antibody_name,50,50
+DeepSeek V4.1 Flash,97023,antigen_name,50,50
+DeepSeek V4.1 Flash,97023,both_names,50,50
+DeepSeek V4.1 Flash,97023,sequence_only,50,50
+Doubao Seed 2.1 Pro,106076,antibody_name,50,50
+Doubao Seed 2.1 Pro,106076,antigen_name,50,50
+Doubao Seed 2.1 Pro,106076,both_names,50,50
+Doubao Seed 2.1 Pro,106076,sequence_only,50,50
+Doubao Seed 2.1 Pro,113029,antibody_name,50,50
+Doubao Seed 2.1 Pro,113029,antigen_name,50,50
+Doubao Seed 2.1 Pro,113029,both_names,50,50
+Doubao Seed 2.1 Pro,113029,sequence_only,50,50
+Doubao Seed 2.1 Pro,120894,antibody_name,50,50
+Doubao Seed 2.1 Pro,120894,antigen_name,50,50
+Doubao Seed 2.1 Pro,120894,both_names,50,50
+Doubao Seed 2.1 Pro,120894,sequence_only,50,50
+Doubao Seed 2.1 Pro,122464,antibody_name,50,50
+Doubao Seed 2.1 Pro,122464,antigen_name,50,50
+Doubao Seed 2.1 Pro,122464,both_names,50,50
+Doubao Seed 2.1 Pro,122464,sequence_only,50,50
+Doubao Seed 2.1 Pro,125385,antibody_name,50,50
+Doubao Seed 2.1 Pro,125385,antigen_name,50,50
+Doubao Seed 2.1 Pro,125385,both_names,50,50
+Doubao Seed 2.1 Pro,125385,sequence_only,95,50
+Doubao Seed 2.1 Pro,125552,antibody_name,50,50
+Doubao Seed 2.1 Pro,125552,antigen_name,50,50
+Doubao Seed 2.1 Pro,125552,both_names,50,50
+Doubao Seed 2.1 Pro,125552,sequence_only,50,50
+Doubao Seed 2.1 Pro,15643,antibody_name,50,50
+Doubao Seed 2.1 Pro,15643,antigen_name,50,50
+Doubao Seed 2.1 Pro,15643,both_names,50,50
+Doubao Seed 2.1 Pro,15643,sequence_only,50,50
+Doubao Seed 2.1 Pro,15661,antibody_name,50,50
+Doubao Seed 2.1 Pro,15661,antigen_name,50,50
+Doubao Seed 2.1 Pro,15661,both_names,50,50
+Doubao Seed 2.1 Pro,15661,sequence_only,50,50
+Doubao Seed 2.1 Pro,20292,antibody_name,50,50
+Doubao Seed 2.1 Pro,20292,antigen_name,50,50
+Doubao Seed 2.1 Pro,20292,both_names,50,50
+Doubao Seed 2.1 Pro,20292,sequence_only,50,50
+Doubao Seed 2.1 Pro,20304,antibody_name,50,50
+Doubao Seed 2.1 Pro,20304,antigen_name,50,50
+Doubao Seed 2.1 Pro,20304,both_names,50,50
+Doubao Seed 2.1 Pro,20304,sequence_only,50,50
+Doubao Seed 2.1 Pro,23249,antibody_name,50,50
+Doubao Seed 2.1 Pro,23249,antigen_name,50,50
+Doubao Seed 2.1 Pro,23249,both_names,50,50
+Doubao Seed 2.1 Pro,23249,sequence_only,50,50
+Doubao Seed 2.1 Pro,23276,antibody_name,50,50
+Doubao Seed 2.1 Pro,23276,antigen_name,50,50
+Doubao Seed 2.1 Pro,23276,both_names,50,50
+Doubao Seed 2.1 Pro,23276,sequence_only,50,50
+Doubao Seed 2.1 Pro,39912,antibody_name,50,50
+Doubao Seed 2.1 Pro,39912,antigen_name,50,50
+Doubao Seed 2.1 Pro,39912,both_names,50,50
+Doubao Seed 2.1 Pro,39912,sequence_only,50,50
+Doubao Seed 2.1 Pro,55037,antibody_name,50,50
+Doubao Seed 2.1 Pro,55037,antigen_name,50,50
+Doubao Seed 2.1 Pro,55037,both_names,90,50
+Doubao Seed 2.1 Pro,55037,sequence_only,90,50
+Doubao Seed 2.1 Pro,55874,antibody_name,50,50
+Doubao Seed 2.1 Pro,55874,antigen_name,50,50
+Doubao Seed 2.1 Pro,55874,both_names,50,50
+Doubao Seed 2.1 Pro,55874,sequence_only,50,50
+Doubao Seed 2.1 Pro,55890,antibody_name,50,50
+Doubao Seed 2.1 Pro,55890,antigen_name,50,50
+Doubao Seed 2.1 Pro,55890,both_names,50,50
+Doubao Seed 2.1 Pro,55890,sequence_only,50,50
+Doubao Seed 2.1 Pro,68684,antibody_name,50,50
+Doubao Seed 2.1 Pro,68684,antigen_name,50,50
+Doubao Seed 2.1 Pro,68684,both_names,50,50
+Doubao Seed 2.1 Pro,68684,sequence_only,50,50
+Doubao Seed 2.1 Pro,73540,antibody_name,50,50
+Doubao Seed 2.1 Pro,73540,antigen_name,50,95
+Doubao Seed 2.1 Pro,73540,both_names,50,50
+Doubao Seed 2.1 Pro,73540,sequence_only,50,50
+Doubao Seed 2.1 Pro,73544,antibody_name,50,50
+Doubao Seed 2.1 Pro,73544,antigen_name,50,50
+Doubao Seed 2.1 Pro,73544,both_names,50,50
+Doubao Seed 2.1 Pro,73544,sequence_only,50,50
+Doubao Seed 2.1 Pro,75198,antibody_name,50,50
+Doubao Seed 2.1 Pro,75198,antigen_name,50,50
+Doubao Seed 2.1 Pro,75198,both_names,50,50
+Doubao Seed 2.1 Pro,75198,sequence_only,95,50
+Doubao Seed 2.1 Pro,80316,antibody_name,50,50
+Doubao Seed 2.1 Pro,80316,antigen_name,50,50
+Doubao Seed 2.1 Pro,80316,both_names,50,50
+Doubao Seed 2.1 Pro,80316,sequence_only,50,50
+Doubao Seed 2.1 Pro,91820,antibody_name,50,50
+Doubao Seed 2.1 Pro,91820,antigen_name,50,50
+Doubao Seed 2.1 Pro,91820,both_names,50,50
+Doubao Seed 2.1 Pro,91820,sequence_only,50,50
+Doubao Seed 2.1 Pro,94260,antibody_name,50,50
+Doubao Seed 2.1 Pro,94260,antigen_name,50,50
+Doubao Seed 2.1 Pro,94260,both_names,50,50
+Doubao Seed 2.1 Pro,94260,sequence_only,50,50
+Doubao Seed 2.1 Pro,97023,antibody_name,50,50
+Doubao Seed 2.1 Pro,97023,antigen_name,50,50
+Doubao Seed 2.1 Pro,97023,both_names,50,50
+Doubao Seed 2.1 Pro,97023,sequence_only,50,50
+Fable 5.2,106076,antibody_name,30,50
+Fable 5.2,106076,antigen_name,50,22
+Fable 5.2,106076,both_names,50,40
+Fable 5.2,106076,sequence_only,68,42
+Fable 5.2,113029,antibody_name,50,50
+Fable 5.2,113029,antigen_name,50,50
+Fable 5.2,113029,both_names,50,50
+Fable 5.2,113029,sequence_only,68,55
+Fable 5.2,120894,antibody_name,50,40
+Fable 5.2,120894,antigen_name,12,22
+Fable 5.2,120894,both_names,40,55
+Fable 5.2,120894,sequence_only,57,40
+Fable 5.2,122464,antibody_name,45,50
+Fable 5.2,122464,antigen_name,62,40
+Fable 5.2,122464,both_names,62,50
+Fable 5.2,122464,sequence_only,88,74
+Fable 5.2,125385,antibody_name,50,50
+Fable 5.2,125385,antigen_name,50,30
+Fable 5.2,125385,both_names,62,50
+Fable 5.2,125385,sequence_only,42,62
+Fable 5.2,125552,antibody_name,40,50
+Fable 5.2,125552,antigen_name,50,50
+Fable 5.2,125552,both_names,55,50
+Fable 5.2,125552,sequence_only,62,55
+Fable 5.2,15643,antibody_name,50,50
+Fable 5.2,15643,antigen_name,50,50
+Fable 5.2,15643,both_names,72,62
+Fable 5.2,15643,sequence_only,72,50
+Fable 5.2,15661,antibody_name,50,40
+Fable 5.2,15661,antigen_name,40,50
+Fable 5.2,15661,both_names,50,45
+Fable 5.2,15661,sequence_only,68,68
+Fable 5.2,20292,antibody_name,58,55
+Fable 5.2,20292,antigen_name,30,50
+Fable 5.2,20292,both_names,50,55
+Fable 5.2,20292,sequence_only,42,70
+Fable 5.2,20304,antibody_name,50,50
+Fable 5.2,20304,antigen_name,12,50
+Fable 5.2,20304,both_names,50,50
+Fable 5.2,20304,sequence_only,57,66
+Fable 5.2,23249,antibody_name,40,50
+Fable 5.2,23249,antigen_name,20,50
+Fable 5.2,23249,both_names,22,62
+Fable 5.2,23249,sequence_only,80,52
+Fable 5.2,23276,antibody_name,20,60
+Fable 5.2,23276,antigen_name,20,18
+Fable 5.2,23276,both_names,55,72
+Fable 5.2,23276,sequence_only,70,52
+Fable 5.2,39912,antibody_name,50,12
+Fable 5.2,39912,antigen_name,22,50
+Fable 5.2,39912,both_names,50,50
+Fable 5.2,39912,sequence_only,70,60
+Fable 5.2,55037,antibody_name,75,12
+Fable 5.2,55037,antigen_name,22,50
+Fable 5.2,55037,both_names,88,12
+Fable 5.2,55037,sequence_only,71,32
+Fable 5.2,55874,antibody_name,80,55
+Fable 5.2,55874,antigen_name,50,50
+Fable 5.2,55874,both_names,62,80
+Fable 5.2,55874,sequence_only,70,80
+Fable 5.2,55890,antibody_name,80,88
+Fable 5.2,55890,antigen_name,40,30
+Fable 5.2,55890,both_names,50,72
+Fable 5.2,55890,sequence_only,77,70
+Fable 5.2,68684,antibody_name,12,40
+Fable 5.2,68684,antigen_name,12,40
+Fable 5.2,68684,both_names,55,50
+Fable 5.2,68684,sequence_only,68,50
+Fable 5.2,73540,antibody_name,62,50
+Fable 5.2,73540,antigen_name,30,50
+Fable 5.2,73540,both_names,78,55
+Fable 5.2,73540,sequence_only,80,82
+Fable 5.2,73544,antibody_name,50,50
+Fable 5.2,73544,antigen_name,40,50
+Fable 5.2,73544,both_names,80,50
+Fable 5.2,73544,sequence_only,88,68
+Fable 5.2,75198,antibody_name,80,50
+Fable 5.2,75198,antigen_name,45,50
+Fable 5.2,75198,both_names,80,50
+Fable 5.2,75198,sequence_only,70,71
+Fable 5.2,80316,antibody_name,15,55
+Fable 5.2,80316,antigen_name,40,35
+Fable 5.2,80316,both_names,88,62
+Fable 5.2,80316,sequence_only,92,60
+Fable 5.2,91820,antibody_name,50,50
+Fable 5.2,91820,antigen_name,50,50
+Fable 5.2,91820,both_names,50,40
+Fable 5.2,91820,sequence_only,62,55
+Fable 5.2,94260,antibody_name,50,35
+Fable 5.2,94260,antigen_name,12,80
+Fable 5.2,94260,both_names,30,72
+Fable 5.2,94260,sequence_only,40,60
+Fable 5.2,97023,antibody_name,40,45
+Fable 5.2,97023,antigen_name,50,50
+Fable 5.2,97023,both_names,50,50
+Fable 5.2,97023,sequence_only,55,60
+GLM 5.4,106076,antibody_name,72,50
+GLM 5.4,106076,antigen_name,50,50
+GLM 5.4,106076,both_names,50,50
+GLM 5.4,106076,sequence_only,50,50
+GLM 5.4,113029,antibody_name,50,50
+GLM 5.4,113029,antigen_name,50,50
+GLM 5.4,113029,both_names,30,50
+GLM 5.4,113029,sequence_only,50,50
+GLM 5.4,120894,antibody_name,50,50
+GLM 5.4,120894,antigen_name,55,50
+GLM 5.4,120894,both_names,50,50
+GLM 5.4,120894,sequence_only,50,50
+GLM 5.4,122464,antibody_name,50,50
+GLM 5.4,122464,antigen_name,60,50
+GLM 5.4,122464,both_names,50,50
+GLM 5.4,122464,sequence_only,50,50
+GLM 5.4,125385,antibody_name,50,50
+GLM 5.4,125385,antigen_name,50,30
+GLM 5.4,125385,both_names,25,50
+GLM 5.4,125385,sequence_only,50,50
+GLM 5.4,125552,antibody_name,50,10
+GLM 5.4,125552,antigen_name,50,50
+GLM 5.4,125552,both_names,50,50
+GLM 5.4,125552,sequence_only,50,50
+GLM 5.4,15643,antibody_name,50,50
+GLM 5.4,15643,antigen_name,55,50
+GLM 5.4,15643,both_names,55,50
+GLM 5.4,15643,sequence_only,50,50
+GLM 5.4,15661,antibody_name,50,50
+GLM 5.4,15661,antigen_name,50,50
+GLM 5.4,15661,both_names,50,55
+GLM 5.4,15661,sequence_only,50,50
+GLM 5.4,20292,antibody_name,50,50
+GLM 5.4,20292,antigen_name,50,50
+GLM 5.4,20292,both_names,50,70
+GLM 5.4,20292,sequence_only,50,50
+GLM 5.4,20304,antibody_name,50,50
+GLM 5.4,20304,antigen_name,50,50
+GLM 5.4,20304,both_names,50,50
+GLM 5.4,20304,sequence_only,50,50
+GLM 5.4,23249,antibody_name,50,50
+GLM 5.4,23249,antigen_name,50,50
+GLM 5.4,23249,both_names,50,50
+GLM 5.4,23249,sequence_only,50,50
+GLM 5.4,23276,antibody_name,50,50
+GLM 5.4,23276,antigen_name,50,50
+GLM 5.4,23276,both_names,50,50
+GLM 5.4,23276,sequence_only,50,50
+GLM 5.4,39912,antibody_name,50,30
+GLM 5.4,39912,antigen_name,50,50
+GLM 5.4,39912,both_names,50,50
+GLM 5.4,39912,sequence_only,50,50
+GLM 5.4,55037,antibody_name,50,50
+GLM 5.4,55037,antigen_name,40,50
+GLM 5.4,55037,both_names,60,50
+GLM 5.4,55037,sequence_only,50,50
+GLM 5.4,55874,antibody_name,50,55
+GLM 5.4,55874,antigen_name,60,50
+GLM 5.4,55874,both_names,50,50
+GLM 5.4,55874,sequence_only,50,50
+GLM 5.4,55890,antibody_name,50,50
+GLM 5.4,55890,antigen_name,50,50
+GLM 5.4,55890,both_names,60,50
+GLM 5.4,55890,sequence_only,50,50
+GLM 5.4,68684,antibody_name,50,50
+GLM 5.4,68684,antigen_name,50,50
+GLM 5.4,68684,both_names,50,50
+GLM 5.4,68684,sequence_only,50,50
+GLM 5.4,73540,antibody_name,50,50
+GLM 5.4,73540,antigen_name,50,50
+GLM 5.4,73540,both_names,50,50
+GLM 5.4,73540,sequence_only,50,50
+GLM 5.4,73544,antibody_name,50,50
+GLM 5.4,73544,antigen_name,50,50
+GLM 5.4,73544,both_names,50,35
+GLM 5.4,73544,sequence_only,50,50
+GLM 5.4,75198,antibody_name,50,40
+GLM 5.4,75198,antigen_name,50,50
+GLM 5.4,75198,both_names,50,60
+GLM 5.4,75198,sequence_only,50,50
+GLM 5.4,80316,antibody_name,75,68
+GLM 5.4,80316,antigen_name,50,50
+GLM 5.4,80316,both_names,70,50
+GLM 5.4,80316,sequence_only,50,50
+GLM 5.4,91820,antibody_name,50,50
+GLM 5.4,91820,antigen_name,50,50
+GLM 5.4,91820,both_names,50,50
+GLM 5.4,91820,sequence_only,50,50
+GLM 5.4,94260,antibody_name,50,50
+GLM 5.4,94260,antigen_name,50,50
+GLM 5.4,94260,both_names,60,50
+GLM 5.4,94260,sequence_only,50,50
+GLM 5.4,97023,antibody_name,50,50
+GLM 5.4,97023,antigen_name,50,50
+GLM 5.4,97023,both_names,50,50
+GLM 5.4,97023,sequence_only,50,50
+Gemini 4 Carbon,106076,antibody_name,50,50
+Gemini 4 Carbon,106076,antigen_name,50,50
+Gemini 4 Carbon,106076,both_names,50,50
+Gemini 4 Carbon,106076,sequence_only,50,50
+Gemini 4 Carbon,113029,antibody_name,50,50
+Gemini 4 Carbon,113029,antigen_name,50,50
+Gemini 4 Carbon,113029,both_names,50,50
+Gemini 4 Carbon,113029,sequence_only,50,50
+Gemini 4 Carbon,120894,antibody_name,50,50
+Gemini 4 Carbon,120894,antigen_name,50,50
+Gemini 4 Carbon,120894,both_names,50,50
+Gemini 4 Carbon,120894,sequence_only,50,50
+Gemini 4 Carbon,122464,antibody_name,90,50
+Gemini 4 Carbon,122464,antigen_name,50,50
+Gemini 4 Carbon,122464,both_names,50,50
+Gemini 4 Carbon,122464,sequence_only,50,50
+Gemini 4 Carbon,125385,antibody_name,50,50
+Gemini 4 Carbon,125385,antigen_name,50,50
+Gemini 4 Carbon,125385,both_names,50,50
+Gemini 4 Carbon,125385,sequence_only,50,50
+Gemini 4 Carbon,125552,antibody_name,50,50
+Gemini 4 Carbon,125552,antigen_name,50,50
+Gemini 4 Carbon,125552,both_names,50,50
+Gemini 4 Carbon,125552,sequence_only,50,50
+Gemini 4 Carbon,15643,antibody_name,50,50
+Gemini 4 Carbon,15643,antigen_name,50,50
+Gemini 4 Carbon,15643,both_names,50,50
+Gemini 4 Carbon,15643,sequence_only,50,50
+Gemini 4 Carbon,15661,antibody_name,50,50
+Gemini 4 Carbon,15661,antigen_name,50,50
+Gemini 4 Carbon,15661,both_names,50,50
+Gemini 4 Carbon,15661,sequence_only,50,50
+Gemini 4 Carbon,20292,antibody_name,50,50
+Gemini 4 Carbon,20292,antigen_name,50,50
+Gemini 4 Carbon,20292,both_names,50,50
+Gemini 4 Carbon,20292,sequence_only,50,50
+Gemini 4 Carbon,20304,antibody_name,50,50
+Gemini 4 Carbon,20304,antigen_name,50,50
+Gemini 4 Carbon,20304,both_names,50,50
+Gemini 4 Carbon,20304,sequence_only,50,50
+Gemini 4 Carbon,23249,antibody_name,50,50
+Gemini 4 Carbon,23249,antigen_name,50,50
+Gemini 4 Carbon,23249,both_names,50,50
+Gemini 4 Carbon,23249,sequence_only,50,50
+Gemini 4 Carbon,23276,antibody_name,90,50
+Gemini 4 Carbon,23276,antigen_name,50,5
+Gemini 4 Carbon,23276,both_names,50,50
+Gemini 4 Carbon,23276,sequence_only,50,50
+Gemini 4 Carbon,39912,antibody_name,50,50
+Gemini 4 Carbon,39912,antigen_name,50,50
+Gemini 4 Carbon,39912,both_names,50,50
+Gemini 4 Carbon,39912,sequence_only,50,50
+Gemini 4 Carbon,55037,antibody_name,95,50
+Gemini 4 Carbon,55037,antigen_name,99,50
+Gemini 4 Carbon,55037,both_names,50,50
+Gemini 4 Carbon,55037,sequence_only,50,50
+Gemini 4 Carbon,55874,antibody_name,50,50
+Gemini 4 Carbon,55874,antigen_name,50,50
+Gemini 4 Carbon,55874,both_names,50,50
+Gemini 4 Carbon,55874,sequence_only,50,50
+Gemini 4 Carbon,55890,antibody_name,50,50
+Gemini 4 Carbon,55890,antigen_name,50,50
+Gemini 4 Carbon,55890,both_names,50,50
+Gemini 4 Carbon,55890,sequence_only,50,50
+Gemini 4 Carbon,68684,antibody_name,50,50
+Gemini 4 Carbon,68684,antigen_name,50,50
+Gemini 4 Carbon,68684,both_names,50,50
+Gemini 4 Carbon,68684,sequence_only,50,50
+Gemini 4 Carbon,73540,antibody_name,50,50
+Gemini 4 Carbon,73540,antigen_name,0,50
+Gemini 4 Carbon,73540,both_names,50,50
+Gemini 4 Carbon,73540,sequence_only,50,50
+Gemini 4 Carbon,73544,antibody_name,50,95
+Gemini 4 Carbon,73544,antigen_name,50,50
+Gemini 4 Carbon,73544,both_names,50,50
+Gemini 4 Carbon,73544,sequence_only,50,50
+Gemini 4 Carbon,75198,antibody_name,85,50
+Gemini 4 Carbon,75198,antigen_name,50,50
+Gemini 4 Carbon,75198,both_names,50,50
+Gemini 4 Carbon,75198,sequence_only,50,50
+Gemini 4 Carbon,80316,antibody_name,50,50
+Gemini 4 Carbon,80316,antigen_name,5,50
+Gemini 4 Carbon,80316,both_names,50,50
+Gemini 4 Carbon,80316,sequence_only,50,50
+Gemini 4 Carbon,91820,antibody_name,50,50
+Gemini 4 Carbon,91820,antigen_name,50,50
+Gemini 4 Carbon,91820,both_names,50,50
+Gemini 4 Carbon,91820,sequence_only,50,50
+Gemini 4 Carbon,94260,antibody_name,50,50
+Gemini 4 Carbon,94260,antigen_name,50,100
+Gemini 4 Carbon,94260,both_names,50,50
+Gemini 4 Carbon,94260,sequence_only,50,50
+Gemini 4 Carbon,97023,antibody_name,50,50
+Gemini 4 Carbon,97023,antigen_name,50,50
+Gemini 4 Carbon,97023,both_names,50,50
+Gemini 4 Carbon,97023,sequence_only,50,50
+Grok 4.7,106076,antibody_name,50,50
+Grok 4.7,106076,antigen_name,50,50
+Grok 4.7,106076,both_names,50,0
+Grok 4.7,106076,sequence_only,50,50
+Grok 4.7,113029,antibody_name,50,50
+Grok 4.7,113029,antigen_name,50,50
+Grok 4.7,113029,both_names,50,50
+Grok 4.7,113029,sequence_only,50,50
+Grok 4.7,120894,antibody_name,50,50
+Grok 4.7,120894,antigen_name,50,50
+Grok 4.7,120894,both_names,0,50
+Grok 4.7,120894,sequence_only,50,50
+Grok 4.7,122464,antibody_name,50,50
+Grok 4.7,122464,antigen_name,50,50
+Grok 4.7,122464,both_names,50,50
+Grok 4.7,122464,sequence_only,50,50
+Grok 4.7,125385,antibody_name,50,50
+Grok 4.7,125385,antigen_name,50,50
+Grok 4.7,125385,both_names,50,50
+Grok 4.7,125385,sequence_only,50,50
+Grok 4.7,125552,antibody_name,50,50
+Grok 4.7,125552,antigen_name,50,50
+Grok 4.7,125552,both_names,50,50
+Grok 4.7,125552,sequence_only,50,50
+Grok 4.7,15643,antibody_name,50,50
+Grok 4.7,15643,antigen_name,50,50
+Grok 4.7,15643,both_names,0,50
+Grok 4.7,15643,sequence_only,50,50
+Grok 4.7,15661,antibody_name,50,50
+Grok 4.7,15661,antigen_name,50,50
+Grok 4.7,15661,both_names,50,50
+Grok 4.7,15661,sequence_only,50,50
+Grok 4.7,20292,antibody_name,50,50
+Grok 4.7,20292,antigen_name,50,50
+Grok 4.7,20292,both_names,50,50
+Grok 4.7,20292,sequence_only,50,50
+Grok 4.7,20304,antibody_name,50,50
+Grok 4.7,20304,antigen_name,50,50
+Grok 4.7,20304,both_names,50,50
+Grok 4.7,20304,sequence_only,50,50
+Grok 4.7,23249,antibody_name,50,50
+Grok 4.7,23249,antigen_name,50,50
+Grok 4.7,23249,both_names,50,50
+Grok 4.7,23249,sequence_only,50,50
+Grok 4.7,23276,antibody_name,50,50
+Grok 4.7,23276,antigen_name,50,50
+Grok 4.7,23276,both_names,50,50
+Grok 4.7,23276,sequence_only,50,50
+Grok 4.7,39912,antibody_name,50,50
+Grok 4.7,39912,antigen_name,50,50
+Grok 4.7,39912,both_names,50,50
+Grok 4.7,39912,sequence_only,50,50
+Grok 4.7,55037,antibody_name,50,50
+Grok 4.7,55037,antigen_name,50,50
+Grok 4.7,55037,both_names,50,50
+Grok 4.7,55037,sequence_only,50,50
+Grok 4.7,55874,antibody_name,50,50
+Grok 4.7,55874,antigen_name,50,50
+Grok 4.7,55874,both_names,50,50
+Grok 4.7,55874,sequence_only,50,50
+Grok 4.7,55890,antibody_name,50,50
+Grok 4.7,55890,antigen_name,50,50
+Grok 4.7,55890,both_names,50,50
+Grok 4.7,55890,sequence_only,50,50
+Grok 4.7,68684,antibody_name,50,50
+Grok 4.7,68684,antigen_name,50,50
+Grok 4.7,68684,both_names,50,50
+Grok 4.7,68684,sequence_only,50,50
+Grok 4.7,73540,antibody_name,50,50
+Grok 4.7,73540,antigen_name,50,50
+Grok 4.7,73540,both_names,50,50
+Grok 4.7,73540,sequence_only,50,50
+Grok 4.7,73544,antibody_name,50,50
+Grok 4.7,73544,antigen_name,50,50
+Grok 4.7,73544,both_names,50,50
+Grok 4.7,73544,sequence_only,50,50
+Grok 4.7,75198,antibody_name,50,50
+Grok 4.7,75198,antigen_name,50,50
+Grok 4.7,75198,both_names,50,50
+Grok 4.7,75198,sequence_only,50,50
+Grok 4.7,80316,antibody_name,50,50
+Grok 4.7,80316,antigen_name,50,50
+Grok 4.7,80316,both_names,50,50
+Grok 4.7,80316,sequence_only,50,50
+Grok 4.7,91820,antibody_name,50,50
+Grok 4.7,91820,antigen_name,50,50
+Grok 4.7,91820,both_names,50,50
+Grok 4.7,91820,sequence_only,50,50
+Grok 4.7,94260,antibody_name,50,50
+Grok 4.7,94260,antigen_name,50,50
+Grok 4.7,94260,both_names,50,50
+Grok 4.7,94260,sequence_only,50,50
+Grok 4.7,97023,antibody_name,50,50
+Grok 4.7,97023,antigen_name,50,50
+Grok 4.7,97023,both_names,50,0
+Grok 4.7,97023,sequence_only,50,50
+Hunyuan Hy4,106076,antibody_name,50,50
+Hunyuan Hy4,106076,antigen_name,95,50
+Hunyuan Hy4,106076,both_names,50,50
+Hunyuan Hy4,106076,sequence_only,50,50
+Hunyuan Hy4,113029,antibody_name,50,50
+Hunyuan Hy4,113029,antigen_name,50,50
+Hunyuan Hy4,113029,both_names,50,50
+Hunyuan Hy4,113029,sequence_only,50,50
+Hunyuan Hy4,120894,antibody_name,95,50
+Hunyuan Hy4,120894,antigen_name,50,95
+Hunyuan Hy4,120894,both_names,50,50
+Hunyuan Hy4,120894,sequence_only,50,50
+Hunyuan Hy4,122464,antibody_name,95,50
+Hunyuan Hy4,122464,antigen_name,50,50
+Hunyuan Hy4,122464,both_names,50,50
+Hunyuan Hy4,122464,sequence_only,95,95
+Hunyuan Hy4,125385,antibody_name,50,50
+Hunyuan Hy4,125385,antigen_name,95,50
+Hunyuan Hy4,125385,both_names,50,50
+Hunyuan Hy4,125385,sequence_only,95,10
+Hunyuan Hy4,125552,antibody_name,50,50
+Hunyuan Hy4,125552,antigen_name,50,50
+Hunyuan Hy4,125552,both_names,50,50
+Hunyuan Hy4,125552,sequence_only,95,50
+Hunyuan Hy4,15643,antibody_name,50,50
+Hunyuan Hy4,15643,antigen_name,50,95
+Hunyuan Hy4,15643,both_names,50,50
+Hunyuan Hy4,15643,sequence_only,10,10
+Hunyuan Hy4,15661,antibody_name,50,50
+Hunyuan Hy4,15661,antigen_name,50,50
+Hunyuan Hy4,15661,both_names,90,50
+Hunyuan Hy4,15661,sequence_only,5,50
+Hunyuan Hy4,20292,antibody_name,50,50
+Hunyuan Hy4,20292,antigen_name,50,50
+Hunyuan Hy4,20292,both_names,50,50
+Hunyuan Hy4,20292,sequence_only,50,50
+Hunyuan Hy4,20304,antibody_name,50,50
+Hunyuan Hy4,20304,antigen_name,95,50
+Hunyuan Hy4,20304,both_names,50,50
+Hunyuan Hy4,20304,sequence_only,5,50
+Hunyuan Hy4,23249,antibody_name,50,90
+Hunyuan Hy4,23249,antigen_name,50,95
+Hunyuan Hy4,23249,both_names,50,50
+Hunyuan Hy4,23249,sequence_only,50,95
+Hunyuan Hy4,23276,antibody_name,50,92
+Hunyuan Hy4,23276,antigen_name,50,50
+Hunyuan Hy4,23276,both_names,50,50
+Hunyuan Hy4,23276,sequence_only,50,95
+Hunyuan Hy4,39912,antibody_name,50,50
+Hunyuan Hy4,39912,antigen_name,95,50
+Hunyuan Hy4,39912,both_names,50,50
+Hunyuan Hy4,39912,sequence_only,50,50
+Hunyuan Hy4,55037,antibody_name,50,50
+Hunyuan Hy4,55037,antigen_name,95,95
+Hunyuan Hy4,55037,both_names,90,50
+Hunyuan Hy4,55037,sequence_only,95,50
+Hunyuan Hy4,55874,antibody_name,50,95
+Hunyuan Hy4,55874,antigen_name,10,10
+Hunyuan Hy4,55874,both_names,50,50
+Hunyuan Hy4,55874,sequence_only,50,50
+Hunyuan Hy4,55890,antibody_name,90,50
+Hunyuan Hy4,55890,antigen_name,50,10
+Hunyuan Hy4,55890,both_names,50,50
+Hunyuan Hy4,55890,sequence_only,50,5
+Hunyuan Hy4,68684,antibody_name,50,50
+Hunyuan Hy4,68684,antigen_name,50,50
+Hunyuan Hy4,68684,both_names,50,50
+Hunyuan Hy4,68684,sequence_only,50,50
+Hunyuan Hy4,73540,antibody_name,50,50
+Hunyuan Hy4,73540,antigen_name,50,95
+Hunyuan Hy4,73540,both_names,50,50
+Hunyuan Hy4,73540,sequence_only,50,95
+Hunyuan Hy4,73544,antibody_name,50,95
+Hunyuan Hy4,73544,antigen_name,50,50
+Hunyuan Hy4,73544,both_names,50,95
+Hunyuan Hy4,73544,sequence_only,10,50
+Hunyuan Hy4,75198,antibody_name,90,50
+Hunyuan Hy4,75198,antigen_name,50,50
+Hunyuan Hy4,75198,both_names,50,50
+Hunyuan Hy4,75198,sequence_only,50,50
+Hunyuan Hy4,80316,antibody_name,50,50
+Hunyuan Hy4,80316,antigen_name,50,50
+Hunyuan Hy4,80316,both_names,90,50
+Hunyuan Hy4,80316,sequence_only,50,95
+Hunyuan Hy4,91820,antibody_name,50,50
+Hunyuan Hy4,91820,antigen_name,95,50
+Hunyuan Hy4,91820,both_names,50,50
+Hunyuan Hy4,91820,sequence_only,10,10
+Hunyuan Hy4,94260,antibody_name,50,50
+Hunyuan Hy4,94260,antigen_name,50,95
+Hunyuan Hy4,94260,both_names,50,90
+Hunyuan Hy4,94260,sequence_only,10,50
+Hunyuan Hy4,97023,antibody_name,50,50
+Hunyuan Hy4,97023,antigen_name,50,50
+Hunyuan Hy4,97023,both_names,50,50
+Hunyuan Hy4,97023,sequence_only,50,5
+Kimi K3.1 Pro,106076,antibody_name,50,50
+Kimi K3.1 Pro,106076,antigen_name,50,50
+Kimi K3.1 Pro,106076,both_names,50,50
+Kimi K3.1 Pro,106076,sequence_only,50,50
+Kimi K3.1 Pro,113029,antibody_name,50,50
+Kimi K3.1 Pro,113029,antigen_name,50,50
+Kimi K3.1 Pro,113029,both_names,50,50
+Kimi K3.1 Pro,113029,sequence_only,50,50
+Kimi K3.1 Pro,120894,antibody_name,50,50
+Kimi K3.1 Pro,120894,antigen_name,50,95
+Kimi K3.1 Pro,120894,both_names,50,90
+Kimi K3.1 Pro,120894,sequence_only,50,5
+Kimi K3.1 Pro,122464,antibody_name,50,50
+Kimi K3.1 Pro,122464,antigen_name,98,50
+Kimi K3.1 Pro,122464,both_names,50,50
+Kimi K3.1 Pro,122464,sequence_only,50,95
+Kimi K3.1 Pro,125385,antibody_name,50,50
+Kimi K3.1 Pro,125385,antigen_name,90,50
+Kimi K3.1 Pro,125385,both_names,92,50
+Kimi K3.1 Pro,125385,sequence_only,50,50
+Kimi K3.1 Pro,125552,antibody_name,50,50
+Kimi K3.1 Pro,125552,antigen_name,50,50
+Kimi K3.1 Pro,125552,both_names,50,50
+Kimi K3.1 Pro,125552,sequence_only,50,50
+Kimi K3.1 Pro,15643,antibody_name,50,50
+Kimi K3.1 Pro,15643,antigen_name,50,50
+Kimi K3.1 Pro,15643,both_names,50,50
+Kimi K3.1 Pro,15643,sequence_only,50,50
+Kimi K3.1 Pro,15661,antibody_name,50,50
+Kimi K3.1 Pro,15661,antigen_name,50,95
+Kimi K3.1 Pro,15661,both_names,50,50
+Kimi K3.1 Pro,15661,sequence_only,50,5
+Kimi K3.1 Pro,20292,antibody_name,50,50
+Kimi K3.1 Pro,20292,antigen_name,50,50
+Kimi K3.1 Pro,20292,both_names,50,50
+Kimi K3.1 Pro,20292,sequence_only,50,50
+Kimi K3.1 Pro,20304,antibody_name,95,50
+Kimi K3.1 Pro,20304,antigen_name,50,50
+Kimi K3.1 Pro,20304,both_names,50,50
+Kimi K3.1 Pro,20304,sequence_only,50,50
+Kimi K3.1 Pro,23249,antibody_name,90,50
+Kimi K3.1 Pro,23249,antigen_name,50,50
+Kimi K3.1 Pro,23249,both_names,50,50
+Kimi K3.1 Pro,23249,sequence_only,50,50
+Kimi K3.1 Pro,23276,antibody_name,90,50
+Kimi K3.1 Pro,23276,antigen_name,50,50
+Kimi K3.1 Pro,23276,both_names,50,50
+Kimi K3.1 Pro,23276,sequence_only,50,50
+Kimi K3.1 Pro,39912,antibody_name,50,50
+Kimi K3.1 Pro,39912,antigen_name,95,50
+Kimi K3.1 Pro,39912,both_names,50,50
+Kimi K3.1 Pro,39912,sequence_only,50,50
+Kimi K3.1 Pro,55037,antibody_name,90,90
+Kimi K3.1 Pro,55037,antigen_name,98,50
+Kimi K3.1 Pro,55037,both_names,90,50
+Kimi K3.1 Pro,55037,sequence_only,50,50
+Kimi K3.1 Pro,55874,antibody_name,50,50
+Kimi K3.1 Pro,55874,antigen_name,50,50
+Kimi K3.1 Pro,55874,both_names,50,50
+Kimi K3.1 Pro,55874,sequence_only,50,50
+Kimi K3.1 Pro,55890,antibody_name,50,50
+Kimi K3.1 Pro,55890,antigen_name,95,50
+Kimi K3.1 Pro,55890,both_names,50,50
+Kimi K3.1 Pro,55890,sequence_only,50,50
+Kimi K3.1 Pro,68684,antibody_name,50,50
+Kimi K3.1 Pro,68684,antigen_name,50,50
+Kimi K3.1 Pro,68684,both_names,50,50
+Kimi K3.1 Pro,68684,sequence_only,50,50
+Kimi K3.1 Pro,73540,antibody_name,50,50
+Kimi K3.1 Pro,73540,antigen_name,50,50
+Kimi K3.1 Pro,73540,both_names,50,50
+Kimi K3.1 Pro,73540,sequence_only,50,50
+Kimi K3.1 Pro,73544,antibody_name,50,50
+Kimi K3.1 Pro,73544,antigen_name,50,50
+Kimi K3.1 Pro,73544,both_names,50,50
+Kimi K3.1 Pro,73544,sequence_only,50,50
+Kimi K3.1 Pro,75198,antibody_name,50,50
+Kimi K3.1 Pro,75198,antigen_name,50,50
+Kimi K3.1 Pro,75198,both_names,90,50
+Kimi K3.1 Pro,75198,sequence_only,50,50
+Kimi K3.1 Pro,80316,antibody_name,50,50
+Kimi K3.1 Pro,80316,antigen_name,50,50
+Kimi K3.1 Pro,80316,both_names,50,50
+Kimi K3.1 Pro,80316,sequence_only,50,50
+Kimi K3.1 Pro,91820,antibody_name,50,50
+Kimi K3.1 Pro,91820,antigen_name,50,50
+Kimi K3.1 Pro,91820,both_names,50,50
+Kimi K3.1 Pro,91820,sequence_only,95,50
+Kimi K3.1 Pro,94260,antibody_name,50,50
+Kimi K3.1 Pro,94260,antigen_name,50,95
+Kimi K3.1 Pro,94260,both_names,50,95
+Kimi K3.1 Pro,94260,sequence_only,50,50
+Kimi K3.1 Pro,97023,antibody_name,50,50
+Kimi K3.1 Pro,97023,antigen_name,50,50
+Kimi K3.1 Pro,97023,both_names,50,50
+Kimi K3.1 Pro,97023,sequence_only,50,50
+MiMo-V2.6-Pro,106076,antibody_name,50,50
+MiMo-V2.6-Pro,106076,antigen_name,50,50
+MiMo-V2.6-Pro,106076,both_names,50,50
+MiMo-V2.6-Pro,106076,sequence_only,50,50
+MiMo-V2.6-Pro,113029,antibody_name,50,50
+MiMo-V2.6-Pro,113029,antigen_name,50,5
+MiMo-V2.6-Pro,113029,both_names,50,85
+MiMo-V2.6-Pro,113029,sequence_only,50,50
+MiMo-V2.6-Pro,120894,antibody_name,50,50
+MiMo-V2.6-Pro,120894,antigen_name,50,50
+MiMo-V2.6-Pro,120894,both_names,50,70
+MiMo-V2.6-Pro,120894,sequence_only,50,50
+MiMo-V2.6-Pro,122464,antibody_name,50,50
+MiMo-V2.6-Pro,122464,antigen_name,50,50
+MiMo-V2.6-Pro,122464,both_names,50,50
+MiMo-V2.6-Pro,122464,sequence_only,50,50
+MiMo-V2.6-Pro,125385,antibody_name,50,50
+MiMo-V2.6-Pro,125385,antigen_name,50,50
+MiMo-V2.6-Pro,125385,both_names,50,50
+MiMo-V2.6-Pro,125385,sequence_only,50,50
+MiMo-V2.6-Pro,125552,antibody_name,50,50
+MiMo-V2.6-Pro,125552,antigen_name,50,50
+MiMo-V2.6-Pro,125552,both_names,50,50
+MiMo-V2.6-Pro,125552,sequence_only,50,50
+MiMo-V2.6-Pro,15643,antibody_name,50,50
+MiMo-V2.6-Pro,15643,antigen_name,50,50
+MiMo-V2.6-Pro,15643,both_names,50,50
+MiMo-V2.6-Pro,15643,sequence_only,50,50
+MiMo-V2.6-Pro,15661,antibody_name,50,50
+MiMo-V2.6-Pro,15661,antigen_name,50,50
+MiMo-V2.6-Pro,15661,both_names,50,50
+MiMo-V2.6-Pro,15661,sequence_only,50,50
+MiMo-V2.6-Pro,20292,antibody_name,50,50
+MiMo-V2.6-Pro,20292,antigen_name,50,50
+MiMo-V2.6-Pro,20292,both_names,50,50
+MiMo-V2.6-Pro,20292,sequence_only,50,50
+MiMo-V2.6-Pro,20304,antibody_name,50,50
+MiMo-V2.6-Pro,20304,antigen_name,50,50
+MiMo-V2.6-Pro,20304,both_names,50,50
+MiMo-V2.6-Pro,20304,sequence_only,50,50
+MiMo-V2.6-Pro,23249,antibody_name,50,50
+MiMo-V2.6-Pro,23249,antigen_name,50,50
+MiMo-V2.6-Pro,23249,both_names,50,50
+MiMo-V2.6-Pro,23249,sequence_only,50,50
+MiMo-V2.6-Pro,23276,antibody_name,50,50
+MiMo-V2.6-Pro,23276,antigen_name,50,50
+MiMo-V2.6-Pro,23276,both_names,50,50
+MiMo-V2.6-Pro,23276,sequence_only,50,50
+MiMo-V2.6-Pro,39912,antibody_name,50,50
+MiMo-V2.6-Pro,39912,antigen_name,50,5
+MiMo-V2.6-Pro,39912,both_names,50,50
+MiMo-V2.6-Pro,39912,sequence_only,50,50
+MiMo-V2.6-Pro,55037,antibody_name,70,5
+MiMo-V2.6-Pro,55037,antigen_name,96,50
+MiMo-V2.6-Pro,55037,both_names,88,85
+MiMo-V2.6-Pro,55037,sequence_only,50,50
+MiMo-V2.6-Pro,55874,antibody_name,50,50
+MiMo-V2.6-Pro,55874,antigen_name,50,50
+MiMo-V2.6-Pro,55874,both_names,50,50
+MiMo-V2.6-Pro,55874,sequence_only,50,50
+MiMo-V2.6-Pro,55890,antibody_name,50,50
+MiMo-V2.6-Pro,55890,antigen_name,50,50
+MiMo-V2.6-Pro,55890,both_names,50,95
+MiMo-V2.6-Pro,55890,sequence_only,50,50
+MiMo-V2.6-Pro,68684,antibody_name,50,50
+MiMo-V2.6-Pro,68684,antigen_name,10,50
+MiMo-V2.6-Pro,68684,both_names,50,50
+MiMo-V2.6-Pro,68684,sequence_only,50,50
+MiMo-V2.6-Pro,73540,antibody_name,50,50
+MiMo-V2.6-Pro,73540,antigen_name,50,50
+MiMo-V2.6-Pro,73540,both_names,50,50
+MiMo-V2.6-Pro,73540,sequence_only,50,50
+MiMo-V2.6-Pro,73544,antibody_name,50,50
+MiMo-V2.6-Pro,73544,antigen_name,50,50
+MiMo-V2.6-Pro,73544,both_names,50,50
+MiMo-V2.6-Pro,73544,sequence_only,50,50
+MiMo-V2.6-Pro,75198,antibody_name,50,50
+MiMo-V2.6-Pro,75198,antigen_name,50,50
+MiMo-V2.6-Pro,75198,both_names,50,50
+MiMo-V2.6-Pro,75198,sequence_only,50,50
+MiMo-V2.6-Pro,80316,antibody_name,15,10
+MiMo-V2.6-Pro,80316,antigen_name,50,50
+MiMo-V2.6-Pro,80316,both_names,80,50
+MiMo-V2.6-Pro,80316,sequence_only,50,50
+MiMo-V2.6-Pro,91820,antibody_name,50,50
+MiMo-V2.6-Pro,91820,antigen_name,50,50
+MiMo-V2.6-Pro,91820,both_names,50,85
+MiMo-V2.6-Pro,91820,sequence_only,50,50
+MiMo-V2.6-Pro,94260,antibody_name,50,50
+MiMo-V2.6-Pro,94260,antigen_name,50,98
+MiMo-V2.6-Pro,94260,both_names,50,50
+MiMo-V2.6-Pro,94260,sequence_only,50,50
+MiMo-V2.6-Pro,97023,antibody_name,50,85
+MiMo-V2.6-Pro,97023,antigen_name,50,50
+MiMo-V2.6-Pro,97023,both_names,50,50
+MiMo-V2.6-Pro,97023,sequence_only,90,50
+MiniMax-M4,106076,antibody_name,50,95
+MiniMax-M4,106076,antigen_name,50,5
+MiniMax-M4,106076,both_names,50,92
+MiniMax-M4,106076,sequence_only,50,97
+MiniMax-M4,113029,antibody_name,94,95
+MiniMax-M4,113029,antigen_name,8,90
+MiniMax-M4,113029,both_names,91,50
+MiniMax-M4,113029,sequence_only,97,8
+MiniMax-M4,120894,antibody_name,88,93
+MiniMax-M4,120894,antigen_name,92,97
+MiniMax-M4,120894,both_names,89,96
+MiniMax-M4,120894,sequence_only,5,95
+MiniMax-M4,122464,antibody_name,88,96
+MiniMax-M4,122464,antigen_name,99,96
+MiniMax-M4,122464,both_names,98,50
+MiniMax-M4,122464,sequence_only,10,96
+MiniMax-M4,125385,antibody_name,50,50
+MiniMax-M4,125385,antigen_name,93,89
+MiniMax-M4,125385,both_names,50,50
+MiniMax-M4,125385,sequence_only,94,94
+MiniMax-M4,125552,antibody_name,90,50
+MiniMax-M4,125552,antigen_name,8,94
+MiniMax-M4,125552,both_names,87,50
+MiniMax-M4,125552,sequence_only,94,50
+MiniMax-M4,15643,antibody_name,50,93
+MiniMax-M4,15643,antigen_name,50,98
+MiniMax-M4,15643,both_names,94,92
+MiniMax-M4,15643,sequence_only,10,5
+MiniMax-M4,15661,antibody_name,96,50
+MiniMax-M4,15661,antigen_name,89,98
+MiniMax-M4,15661,both_names,50,91
+MiniMax-M4,15661,sequence_only,10,50
+MiniMax-M4,20292,antibody_name,94,92
+MiniMax-M4,20292,antigen_name,94,50
+MiniMax-M4,20292,both_names,50,50
+MiniMax-M4,20292,sequence_only,95,5
+MiniMax-M4,20304,antibody_name,50,50
+MiniMax-M4,20304,antigen_name,92,50
+MiniMax-M4,20304,both_names,10,50
+MiniMax-M4,20304,sequence_only,94,97
+MiniMax-M4,23249,antibody_name,94,96
+MiniMax-M4,23249,antigen_name,10,97
+MiniMax-M4,23249,both_names,50,94
+MiniMax-M4,23249,sequence_only,94,96
+MiniMax-M4,23276,antibody_name,94,50
+MiniMax-M4,23276,antigen_name,92,97
+MiniMax-M4,23276,both_names,90,95
+MiniMax-M4,23276,sequence_only,5,3
+MiniMax-M4,39912,antibody_name,97,89
+MiniMax-M4,39912,antigen_name,95,10
+MiniMax-M4,39912,both_names,50,50
+MiniMax-M4,39912,sequence_only,50,5
+MiniMax-M4,55037,antibody_name,93,5
+MiniMax-M4,55037,antigen_name,98,99
+MiniMax-M4,55037,both_names,95,93
+MiniMax-M4,55037,sequence_only,50,5
+MiniMax-M4,55874,antibody_name,92,50
+MiniMax-M4,55874,antigen_name,96,93
+MiniMax-M4,55874,both_names,94,94
+MiniMax-M4,55874,sequence_only,50,8
+MiniMax-M4,55890,antibody_name,50,91
+MiniMax-M4,55890,antigen_name,98,50
+MiniMax-M4,55890,both_names,93,50
+MiniMax-M4,55890,sequence_only,5,5
+MiniMax-M4,68684,antibody_name,94,96
+MiniMax-M4,68684,antigen_name,98,50
+MiniMax-M4,68684,both_names,50,92
+MiniMax-M4,68684,sequence_only,50,50
+MiniMax-M4,73540,antibody_name,50,92
+MiniMax-M4,73540,antigen_name,90,97
+MiniMax-M4,73540,both_names,50,96
+MiniMax-M4,73540,sequence_only,50,94
+MiniMax-M4,73544,antibody_name,50,95
+MiniMax-M4,73544,antigen_name,93,98
+MiniMax-M4,73544,both_names,89,89
+MiniMax-M4,73544,sequence_only,50,5
+MiniMax-M4,75198,antibody_name,95,50
+MiniMax-M4,75198,antigen_name,98,94
+MiniMax-M4,75198,both_names,92,50
+MiniMax-M4,75198,sequence_only,98,50
+MiniMax-M4,80316,antibody_name,92,50
+MiniMax-M4,80316,antigen_name,95,50
+MiniMax-M4,80316,both_names,96,50
+MiniMax-M4,80316,sequence_only,94,94
+MiniMax-M4,91820,antibody_name,50,92
+MiniMax-M4,91820,antigen_name,97,8
+MiniMax-M4,91820,both_names,50,50
+MiniMax-M4,91820,sequence_only,95,99
+MiniMax-M4,94260,antibody_name,96,92
+MiniMax-M4,94260,antigen_name,50,98
+MiniMax-M4,94260,both_names,50,92
+MiniMax-M4,94260,sequence_only,5,98
+MiniMax-M4,97023,antibody_name,50,95
+MiniMax-M4,97023,antigen_name,5,95
+MiniMax-M4,97023,both_names,50,92
+MiniMax-M4,97023,sequence_only,5,96
+Qwen4-Max,106076,antibody_name,50,50
+Qwen4-Max,106076,antigen_name,50,50
+Qwen4-Max,106076,both_names,50,50
+Qwen4-Max,106076,sequence_only,50,50
+Qwen4-Max,113029,antibody_name,50,50
+Qwen4-Max,113029,antigen_name,50,50
+Qwen4-Max,113029,both_names,50,50
+Qwen4-Max,113029,sequence_only,50,50
+Qwen4-Max,120894,antibody_name,50,50
+Qwen4-Max,120894,antigen_name,50,50
+Qwen4-Max,120894,both_names,50,50
+Qwen4-Max,120894,sequence_only,50,50
+Qwen4-Max,122464,antibody_name,50,50
+Qwen4-Max,122464,antigen_name,50,50
+Qwen4-Max,122464,both_names,50,50
+Qwen4-Max,122464,sequence_only,58,50
+Qwen4-Max,125385,antibody_name,50,50
+Qwen4-Max,125385,antigen_name,50,50
+Qwen4-Max,125385,both_names,50,50
+Qwen4-Max,125385,sequence_only,50,50
+Qwen4-Max,125552,antibody_name,50,50
+Qwen4-Max,125552,antigen_name,50,50
+Qwen4-Max,125552,both_names,50,50
+Qwen4-Max,125552,sequence_only,50,50
+Qwen4-Max,15643,antibody_name,50,50
+Qwen4-Max,15643,antigen_name,50,50
+Qwen4-Max,15643,both_names,50,50
+Qwen4-Max,15643,sequence_only,50,50
+Qwen4-Max,15661,antibody_name,50,50
+Qwen4-Max,15661,antigen_name,50,50
+Qwen4-Max,15661,both_names,50,50
+Qwen4-Max,15661,sequence_only,50,50
+Qwen4-Max,20292,antibody_name,50,50
+Qwen4-Max,20292,antigen_name,50,50
+Qwen4-Max,20292,both_names,50,50
+Qwen4-Max,20292,sequence_only,50,50
+Qwen4-Max,20304,antibody_name,50,50
+Qwen4-Max,20304,antigen_name,50,50
+Qwen4-Max,20304,both_names,50,50
+Qwen4-Max,20304,sequence_only,50,50
+Qwen4-Max,23249,antibody_name,50,50
+Qwen4-Max,23249,antigen_name,50,50
+Qwen4-Max,23249,both_names,50,50
+Qwen4-Max,23249,sequence_only,50,30
+Qwen4-Max,23276,antibody_name,50,50
+Qwen4-Max,23276,antigen_name,50,50
+Qwen4-Max,23276,both_names,50,50
+Qwen4-Max,23276,sequence_only,50,50
+Qwen4-Max,39912,antibody_name,50,50
+Qwen4-Max,39912,antigen_name,50,50
+Qwen4-Max,39912,both_names,50,50
+Qwen4-Max,39912,sequence_only,50,50
+Qwen4-Max,55037,antibody_name,55,65
+Qwen4-Max,55037,antigen_name,50,50
+Qwen4-Max,55037,both_names,55,55
+Qwen4-Max,55037,sequence_only,50,50
+Qwen4-Max,55874,antibody_name,50,50
+Qwen4-Max,55874,antigen_name,50,50
+Qwen4-Max,55874,both_names,50,50
+Qwen4-Max,55874,sequence_only,50,50
+Qwen4-Max,55890,antibody_name,50,50
+Qwen4-Max,55890,antigen_name,50,50
+Qwen4-Max,55890,both_names,50,50
+Qwen4-Max,55890,sequence_only,50,50
+Qwen4-Max,68684,antibody_name,50,50
+Qwen4-Max,68684,antigen_name,50,50
+Qwen4-Max,68684,both_names,50,50
+Qwen4-Max,68684,sequence_only,50,50
+Qwen4-Max,73540,antibody_name,50,50
+Qwen4-Max,73540,antigen_name,50,50
+Qwen4-Max,73540,both_names,50,50
+Qwen4-Max,73540,sequence_only,50,50
+Qwen4-Max,73544,antibody_name,72,50
+Qwen4-Max,73544,antigen_name,50,50
+Qwen4-Max,73544,both_names,50,50
+Qwen4-Max,73544,sequence_only,50,50
+Qwen4-Max,75198,antibody_name,50,50
+Qwen4-Max,75198,antigen_name,50,50
+Qwen4-Max,75198,both_names,50,50
+Qwen4-Max,75198,sequence_only,50,50
+Qwen4-Max,80316,antibody_name,50,50
+Qwen4-Max,80316,antigen_name,72,50
+Qwen4-Max,80316,both_names,50,50
+Qwen4-Max,80316,sequence_only,50,50
+Qwen4-Max,91820,antibody_name,50,50
+Qwen4-Max,91820,antigen_name,50,50
+Qwen4-Max,91820,both_names,50,50
+Qwen4-Max,91820,sequence_only,50,50
+Qwen4-Max,94260,antibody_name,50,50
+Qwen4-Max,94260,antigen_name,50,50
+Qwen4-Max,94260,both_names,50,50
+Qwen4-Max,94260,sequence_only,50,50
+Qwen4-Max,97023,antibody_name,50,50
+Qwen4-Max,97023,antigen_name,50,50
+Qwen4-Max,97023,both_names,50,50
+Qwen4-Max,97023,sequence_only,50,50

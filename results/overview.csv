@@ -1,0 +1,117 @@
+panel,model,family,metric,estimate,sd,variation_across
+B,AlphaFold-Multimer,PFM,top1_pct,13.33333333,1.446342533,seed
+B,Astra 6.3,LLM,top1_pct,0.1234567901,0.213833433,seed
+B,Boltz-2,PFM,top1_pct,3.148148148,0.3207501495,seed
+B,DeepSeek V4.1 Flash,LLM,top1_pct,0.5555555556,0,seed
+B,Doubao Seed 2.1 Pro,LLM,top1_pct,0.987654321,0.5657500858,seed
+B,Fable 5.2,LLM,top1_pct,42.09876543,0.7709874072,seed
+B,GLM 5.4,LLM,top1_pct,0.8024691358,0.4660391627,seed
+B,Gemini 4 Carbon,LLM,top1_pct,5.308641975,1.313814608,seed
+B,Grok 4.7,LLM,top1_pct,0,0,seed
+B,Hunyuan Hy4,LLM,top1_pct,0.6790123457,0.2828750429,seed
+B,IntelliFold v2,PFM,top1_pct,25.30864198,0.9502965629,seed
+B,Kimi K3.1 Pro,LLM,top1_pct,0.6172839506,0.2828750429,seed
+B,MiMo-V2.6-Pro,LLM,top1_pct,0.9259259259,0.3703703704,seed
+B,MiniMax-M4,LLM,top1_pct,0.9259259259,0.3703703704,seed
+B,OpenFold3,PFM,top1_pct,12.34567901,1.019920472,seed
+B,Protenix-v1,PFM,top1_pct,23.08641975,2.804399183,seed
+B,Protenix-v2,PFM,top1_pct,29.50617284,1.945179167,seed
+B,Qwen4-Max,LLM,top1_pct,1.790123457,0.3854937036,seed
+C,AlphaFold-Multimer,PFM,rho,-0.01577540419,,
+C,Astra 6.3,LLM,rho,-0.02020384127,0.07139566653,prompt
+C,Boltz-2,PFM,rho,-0.04234885343,,
+C,DeepSeek V4.1 Flash,LLM,rho,-0.03726279607,0.03605082966,prompt
+C,Doubao Seed 2.1 Pro,LLM,rho,-0.09955022697,0.0304969433,prompt
+C,Fable 5.2,LLM,rho,0.07669573645,0.04820421976,prompt
+C,GLM 5.4,LLM,rho,-0.006766576773,0.02450866469,prompt
+C,Gemini 4 Carbon,LLM,rho,0.05737126695,0.01653632302,prompt
+C,Grok 4.7,LLM,rho,,,
+C,Hunyuan Hy4,LLM,rho,0.0410061128,0.02540117135,prompt
+C,IntelliFold v2,PFM,rho,0.05936381953,,
+C,Kimi K3.1 Pro,LLM,rho,0.07438886125,0.04594107425,prompt
+C,MiMo-V2.6-Pro,LLM,rho,-0.02185855234,0.02757184777,prompt
+C,MiniMax-M4,LLM,rho,0.01146782127,0.04945189548,prompt
+C,OpenFold3,PFM,rho,-0.01286999338,,
+C,Protenix-v1,PFM,rho,-0.02600879816,,
+C,Protenix-v2,PFM,rho,0.0149008884,,
+C,Qwen4-Max,LLM,rho,0.06221792908,0.03892109895,prompt
+D,AlphaFold 3,PFM,selection_top1_pct,16.9005848,,
+D,Astra 6.3,LLM,selection_top1_pct,0.0,0.0,prompt
+D,Boltz-2,PFM,selection_top1_pct,21.53439153,,
+D,DeepSeek V4.1 Flash,LLM,selection_top1_pct,12.35681797,9.00082645,prompt
+D,Doubao Seed 2.1 Pro,LLM,selection_top1_pct,14.27318296,12.3657636,prompt
+D,Fable 5.2,LLM,selection_top1_pct,26.99410563,13.55844524,prompt
+D,GLM 5.4,LLM,selection_top1_pct,0.34252297,0.00775239,prompt
+D,Gemini 4 Carbon,LLM,selection_top1_pct,0.00371299,0.00425376,prompt
+D,Grok 4.7,LLM,selection_top1_pct,0.0,0.0,prompt
+D,Hunyuan Hy4,LLM,selection_top1_pct,25.58758006,22.43065357,prompt
+D,Kimi K3.1 Pro,LLM,selection_top1_pct,14.39130233,17.25862124,prompt
+D,MiMo-V2.6-Pro,LLM,selection_top1_pct,12.62693771,8.73969196,prompt
+D,MiniMax-M4,LLM,selection_top1_pct,12.75364337,13.31564217,prompt
+D,Mol-1,PFM,selection_top1_pct,31.20300752,,
+D,Protenix,PFM,selection_top1_pct,20.00139237,,
+D,Qwen4-Max,LLM,selection_top1_pct,8.1780841,2.95675139,prompt
+E,AlphaFold 3,PFM,il7ra_pr_auc_pct,19.15510692,,
+E,Astra 6.3,LLM,il7ra_pr_auc_pct,7.51798634,5.99769835,prompt
+E,Boltz-2,PFM,il7ra_pr_auc_pct,11.6028557,,
+E,DeepSeek V4.1 Flash,LLM,il7ra_pr_auc_pct,5.29275168,2.45138973,prompt
+E,Doubao Seed 2.1 Pro,LLM,il7ra_pr_auc_pct,6.10889768,1.59341445,prompt
+E,Fable 5.2,LLM,il7ra_pr_auc_pct,3.39874238,0.54647548,prompt
+E,GLM 5.4,LLM,il7ra_pr_auc_pct,4.00886385,0.17021089,prompt
+E,Gemini 4 Carbon,LLM,il7ra_pr_auc_pct,3.3434885,0.17661437,prompt
+E,Grok 4.7,LLM,il7ra_pr_auc_pct,3.81448322,0.15020253,prompt
+E,Hunyuan Hy4,LLM,il7ra_pr_auc_pct,4.9180662,0.76790377,prompt
+E,Kimi K3.1 Pro,LLM,il7ra_pr_auc_pct,5.3141376,2.21173374,prompt
+E,MiMo-V2.6-Pro,LLM,il7ra_pr_auc_pct,4.28164302,0.74179546,prompt
+E,MiniMax-M4,LLM,il7ra_pr_auc_pct,5.21355234,1.73343384,prompt
+E,Mol-1,PFM,il7ra_pr_auc_pct,28.69385063,,
+E,Protenix,PFM,il7ra_pr_auc_pct,16.32450933,,
+E,Qwen4-Max,LLM,il7ra_pr_auc_pct,3.52975831,0.52653368,prompt
+F,Astra 6.3,LLM,antigen_identification_pct,66.66666667,6.66666667,prompt
+F,DeepSeek V4.1 Flash,LLM,antigen_identification_pct,58.51851852,3.39450051,prompt
+F,Doubao Seed 2.1 Pro,LLM,antigen_identification_pct,41.48148148,10.96196192,prompt
+F,Fable 5.2,LLM,antigen_identification_pct,100,0.00000000,prompt
+F,GLM 5.4,LLM,antigen_identification_pct,30.37037037,7.80418797,prompt
+F,Gemini 4 Carbon,LLM,antigen_identification_pct,85.92592593,10.02055501,prompt
+F,Grok 4.7,LLM,antigen_identification_pct,59.25925926,2.56600120,prompt
+F,Hunyuan Hy4,LLM,antigen_identification_pct,84.44444444,5.87944736,prompt
+F,Kimi K3.1 Pro,LLM,antigen_identification_pct,71.11111111,6.66666667,prompt
+F,MiMo-V2.6-Pro,LLM,antigen_identification_pct,35.55555556,5.87944736,prompt
+F,MiniMax-M4,LLM,antigen_identification_pct,35.55555556,0.00000000,prompt
+F,Qwen4-Max,LLM,antigen_identification_pct,77.03703704,7.14344501,prompt
+G,Astra 6.3,LLM,antibody_to_antigen_pct,0,0.00000000,prompt
+G,DeepSeek V4.1 Flash,LLM,antibody_to_antigen_pct,0.69444444,0.30070327,prompt
+G,Doubao Seed 2.1 Pro,LLM,antibody_to_antigen_pct,0.17361111,0.30070327,prompt
+G,Fable 5.2,LLM,antibody_to_antigen_pct,14.23611111,1.82910655,prompt
+G,GLM 5.4,LLM,antibody_to_antigen_pct,0,0.00000000,prompt
+G,Gemini 4 Carbon,LLM,antibody_to_antigen_pct,3.64583333,0.52083333,prompt
+G,Grok 4.7,LLM,antibody_to_antigen_pct,0.34722222,0.60140653,prompt
+G,Hunyuan Hy4,LLM,antibody_to_antigen_pct,0.34722222,0.30070327,prompt
+G,Kimi K3.1 Pro,LLM,antibody_to_antigen_pct,0.69444444,0.60140653,prompt
+G,MiMo-V2.6-Pro,LLM,antibody_to_antigen_pct,0.17361111,0.30070327,prompt
+G,MiniMax-M4,LLM,antibody_to_antigen_pct,0.69444444,0.30070327,prompt
+G,Qwen4-Max,LLM,antibody_to_antigen_pct,0.52083333,0.52083333,prompt
+H,Astra 6.3,LLM,epitope_hit_pct,38.00000000,5.29150262,prompt
+H,DeepSeek V4.1 Flash,LLM,epitope_hit_pct,41.33333333,4.16333200,prompt
+H,Doubao Seed 2.1 Pro,LLM,epitope_hit_pct,40.66666667,2.30940108,prompt
+H,Fable 5.2,LLM,epitope_hit_pct,60.00000000,2.00000000,prompt
+H,GLM 5.4,LLM,epitope_hit_pct,37.33333333,8.32666400,prompt
+H,Gemini 4 Carbon,LLM,epitope_hit_pct,52.00000000,2.00000000,prompt
+H,Grok 4.7,LLM,epitope_hit_pct,4.66666667,5.03322296,prompt
+H,Hunyuan Hy4,LLM,epitope_hit_pct,38.00000000,3.46410162,prompt
+H,Kimi K3.1 Pro,LLM,epitope_hit_pct,40.00000000,14.42220510,prompt
+H,MiMo-V2.6-Pro,LLM,epitope_hit_pct,42.00000000,6.92820323,prompt
+H,MiniMax-M4,LLM,epitope_hit_pct,35.33333333,1.15470054,prompt
+H,Qwen4-Max,LLM,epitope_hit_pct,48.00000000,2.00000000,prompt
+I,Astra 6.3,LLM,cdr_h3_next_residue_pct,24.40476190,1.03098262,prompt
+I,DeepSeek V4.1 Flash,LLM,cdr_h3_next_residue_pct,25.59523810,4.49394907,prompt
+I,Doubao Seed 2.1 Pro,LLM,cdr_h3_next_residue_pct,20.23809524,4.12393049,prompt
+I,Fable 5.2,LLM,cdr_h3_next_residue_pct,38.69047619,3.71726071,prompt
+I,GLM 5.4,LLM,cdr_h3_next_residue_pct,9.52380952,3.71726071,prompt
+I,Gemini 4 Carbon,LLM,cdr_h3_next_residue_pct,17.26190476,10.76377460,prompt
+I,Grok 4.7,LLM,cdr_h3_next_residue_pct,19.04761905,2.72772363,prompt
+I,Hunyuan Hy4,LLM,cdr_h3_next_residue_pct,20.83333333,5.74026831,prompt
+I,Kimi K3.1 Pro,LLM,cdr_h3_next_residue_pct,21.42857143,6.18589574,prompt
+I,MiMo-V2.6-Pro,LLM,cdr_h3_next_residue_pct,15.47619048,5.15491312,prompt
+I,MiniMax-M4,LLM,cdr_h3_next_residue_pct,25.00000000,3.57142857,prompt
+I,Qwen4-Max,LLM,cdr_h3_next_residue_pct,19.64285714,1.78571429,prompt

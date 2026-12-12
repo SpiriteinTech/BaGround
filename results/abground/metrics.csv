@@ -1,0 +1,384 @@
+model,metric,mean,sd
+Astra 6.3,selection_top1_pct,0.0,0.0
+Astra 6.3,published_positive_accuracy_pct,8.94308943,10.56910569
+Astra 6.3,retest_positive_accuracy_pct,7.24637681,5.02043712
+Astra 6.3,retest_negative_accuracy_pct,1.73160173,1.983799
+Astra 6.3,retest_accuracy_pct,3.79403794,1.24189043
+Astra 6.3,retest_pr_auc_pct,54.85677902,1.01767171
+Astra 6.3,retest_binders_positive,3.33333333,2.30940108
+Astra 6.3,retest_binders_negative,1.33333333,1.52752523
+Astra 6.3,retest_binders_undecided,41.33333333,3.7859389
+Astra 6.3,retest_nonbinders_positive,7.66666667,10.69267662
+Astra 6.3,retest_nonbinders_negative,1.33333333,1.52752523
+Astra 6.3,retest_nonbinders_undecided,68,9.53939201
+Astra 6.3,il7ra_pr_auc_pct,7.51798634,5.99769835
+Astra 6.3,il7ra_accuracy_pct,7.08898944,5.72953844
+Astra 6.3,il7ra_top10_hits,0.5769863,0.36915284
+Astra 6.3,il7ra_recall10_pct,6.4109589,4.10169827
+Astra 6.3,il7ra_top30_hits,1.26535284,0.16402026
+Astra 6.3,il7ra_published_pr_auc_pct,1.99820802,0.11957889
+Astra 6.3,il7ra_new_subset_pr_auc_pct,5.46431962,6.24456541
+Astra 6.3,pdl1_positive,21.33333333,34.38507428
+Astra 6.3,pdl1_negative,4.33333333,3.51188458
+Astra 6.3,pdl1_undecided,79.33333333,37.5277675
+Astra 6.3,pdl1_no_score,0,0.0
+Astra 6.3,pdl1_accuracy_pct,4.12698413,3.34465199
+DeepSeek V4.1 Flash,selection_top1_pct,12.35681797,9.00082645
+DeepSeek V4.1 Flash,published_positive_accuracy_pct,61.24661247,8.14362016
+DeepSeek V4.1 Flash,retest_positive_accuracy_pct,60.86956522,11.50326657
+DeepSeek V4.1 Flash,retest_negative_accuracy_pct,6.49350649,5.19480519
+DeepSeek V4.1 Flash,retest_accuracy_pct,26.82926829,1.62601626
+DeepSeek V4.1 Flash,retest_pr_auc_pct,60.63756868,1.50354675
+DeepSeek V4.1 Flash,retest_binders_positive,28,5.29150262
+DeepSeek V4.1 Flash,retest_binders_negative,2.66666667,2.88675135
+DeepSeek V4.1 Flash,retest_binders_undecided,15.33333333,6.80685929
+DeepSeek V4.1 Flash,retest_nonbinders_positive,47.33333333,5.50757055
+DeepSeek V4.1 Flash,retest_nonbinders_negative,5,4.0
+DeepSeek V4.1 Flash,retest_nonbinders_undecided,24.66666667,5.13160144
+DeepSeek V4.1 Flash,il7ra_pr_auc_pct,5.29275168,2.45138973
+DeepSeek V4.1 Flash,il7ra_accuracy_pct,11.01055807,3.79479506
+DeepSeek V4.1 Flash,il7ra_top10_hits,0.44816054,0.38863682
+DeepSeek V4.1 Flash,il7ra_recall10_pct,4.9795615,4.31818691
+DeepSeek V4.1 Flash,il7ra_top30_hits,1.58187135,1.77406362
+DeepSeek V4.1 Flash,il7ra_published_pr_auc_pct,2.58470406,0.80538366
+DeepSeek V4.1 Flash,il7ra_new_subset_pr_auc_pct,2.89662094,1.40961357
+DeepSeek V4.1 Flash,pdl1_positive,102.33333333,1.52752523
+DeepSeek V4.1 Flash,pdl1_negative,0,0.0
+DeepSeek V4.1 Flash,pdl1_undecided,2.66666667,1.52752523
+DeepSeek V4.1 Flash,pdl1_no_score,0,0.0
+DeepSeek V4.1 Flash,pdl1_accuracy_pct,0.0,0.0
+Doubao Seed 2.1 Pro,selection_top1_pct,14.27318296,12.3657636
+Doubao Seed 2.1 Pro,published_positive_accuracy_pct,86.17886179,5.69105691
+Doubao Seed 2.1 Pro,retest_positive_accuracy_pct,77.53623188,6.64141405
+Doubao Seed 2.1 Pro,retest_negative_accuracy_pct,4.76190476,2.70346234
+Doubao Seed 2.1 Pro,retest_accuracy_pct,31.97831978,2.34695231
+Doubao Seed 2.1 Pro,retest_pr_auc_pct,60.83492353,4.06463962
+Doubao Seed 2.1 Pro,retest_binders_positive,35.66666667,3.05505046
+Doubao Seed 2.1 Pro,retest_binders_negative,2.66666667,1.52752523
+Doubao Seed 2.1 Pro,retest_binders_undecided,7.66666667,4.04145188
+Doubao Seed 2.1 Pro,retest_nonbinders_positive,70.33333333,4.04145188
+Doubao Seed 2.1 Pro,retest_nonbinders_negative,3.66666667,2.081666
+Doubao Seed 2.1 Pro,retest_nonbinders_undecided,3,3.0
+Doubao Seed 2.1 Pro,il7ra_pr_auc_pct,6.10889768,1.59341445
+Doubao Seed 2.1 Pro,il7ra_accuracy_pct,8.74811463,1.82871126
+Doubao Seed 2.1 Pro,il7ra_top10_hits,0.44260753,0.73438217
+Doubao Seed 2.1 Pro,il7ra_recall10_pct,4.91786141,8.15980189
+Doubao Seed 2.1 Pro,il7ra_top30_hits,2.11948925,1.58395762
+Doubao Seed 2.1 Pro,il7ra_published_pr_auc_pct,1.96231305,0.62708477
+Doubao Seed 2.1 Pro,il7ra_new_subset_pr_auc_pct,3.21602081,0.93353957
+Doubao Seed 2.1 Pro,pdl1_positive,103,1.0
+Doubao Seed 2.1 Pro,pdl1_negative,2,1.0
+Doubao Seed 2.1 Pro,pdl1_undecided,0,0.0
+Doubao Seed 2.1 Pro,pdl1_no_score,0,0.0
+Doubao Seed 2.1 Pro,pdl1_accuracy_pct,1.9047619,0.95238095
+Fable 5.2,selection_top1_pct,26.99410563,13.55844524
+Fable 5.2,published_positive_accuracy_pct,9.21409214,3.66605671
+Fable 5.2,retest_positive_accuracy_pct,15.2173913,6.52173913
+Fable 5.2,retest_negative_accuracy_pct,91.34199134,1.983799
+Fable 5.2,retest_accuracy_pct,62.87262873,1.24189043
+Fable 5.2,retest_pr_auc_pct,61.60747162,2.5004803
+Fable 5.2,retest_binders_positive,7,3.0
+Fable 5.2,retest_binders_negative,37,3.46410162
+Fable 5.2,retest_binders_undecided,2,1.73205081
+Fable 5.2,retest_nonbinders_positive,4.33333333,1.52752523
+Fable 5.2,retest_nonbinders_negative,70.33333333,1.52752523
+Fable 5.2,retest_nonbinders_undecided,2.33333333,0.57735027
+Fable 5.2,il7ra_pr_auc_pct,3.39874238,0.54647548
+Fable 5.2,il7ra_accuracy_pct,87.93363499,5.65761669
+Fable 5.2,il7ra_top10_hits,0.05128205,0.08882312
+Fable 5.2,il7ra_recall10_pct,0.56980057,0.98692354
+Fable 5.2,il7ra_top30_hits,0.33333333,0.57735027
+Fable 5.2,il7ra_published_pr_auc_pct,6.22309319,3.04534828
+Fable 5.2,il7ra_new_subset_pr_auc_pct,1.79529111,0.25973658
+Fable 5.2,pdl1_positive,33.66666667,4.04145188
+Fable 5.2,pdl1_negative,65.66666667,11.37248141
+Fable 5.2,pdl1_undecided,2,2.64575131
+Fable 5.2,pdl1_no_score,3.66666667,4.72581563
+Fable 5.2,pdl1_accuracy_pct,62.53968254,10.83093467
+GLM 5.4,selection_top1_pct,0.34252297,0.00775239
+GLM 5.4,published_positive_accuracy_pct,11.65311653,2.48378086
+GLM 5.4,retest_positive_accuracy_pct,5.07246377,3.32070703
+GLM 5.4,retest_negative_accuracy_pct,37.66233766,10.63032828
+GLM 5.4,retest_accuracy_pct,25.47425474,6.62156733
+GLM 5.4,retest_pr_auc_pct,61.3523864,4.37945952
+GLM 5.4,retest_binders_positive,2.33333333,1.52752523
+GLM 5.4,retest_binders_negative,19.66666667,5.50757055
+GLM 5.4,retest_binders_undecided,24,5.29150262
+GLM 5.4,retest_nonbinders_positive,12,3.60555128
+GLM 5.4,retest_nonbinders_negative,29,8.18535277
+GLM 5.4,retest_nonbinders_undecided,36,11.53256259
+GLM 5.4,il7ra_pr_auc_pct,4.00886385,0.17021089
+GLM 5.4,il7ra_accuracy_pct,35.74660633,12.16681417
+GLM 5.4,il7ra_top10_hits,0,0.0
+GLM 5.4,il7ra_recall10_pct,0.0,0.0
+GLM 5.4,il7ra_top30_hits,0.69529584,0.41318846
+GLM 5.4,il7ra_published_pr_auc_pct,1.85630046,0.27864441
+GLM 5.4,il7ra_new_subset_pr_auc_pct,2.1022566,0.15679433
+GLM 5.4,pdl1_positive,27.33333333,12.05542755
+GLM 5.4,pdl1_negative,22.66666667,6.65832812
+GLM 5.4,pdl1_undecided,55,18.68154169
+GLM 5.4,pdl1_no_score,0,0.0
+GLM 5.4,pdl1_accuracy_pct,21.58730159,6.34126487
+Gemini 4 Carbon,selection_top1_pct,0.00371299,0.00425376
+Gemini 4 Carbon,published_positive_accuracy_pct,1.62601626,0.0
+Gemini 4 Carbon,retest_positive_accuracy_pct,2.17391304,2.17391304
+Gemini 4 Carbon,retest_negative_accuracy_pct,34.63203463,9.21376479
+Gemini 4 Carbon,retest_accuracy_pct,22.49322493,6.57146648
+Gemini 4 Carbon,retest_pr_auc_pct,62.03502333,5.34756394
+Gemini 4 Carbon,retest_binders_positive,1,1.0
+Gemini 4 Carbon,retest_binders_negative,17.33333333,4.04145188
+Gemini 4 Carbon,retest_binders_undecided,27.66666667,5.03322296
+Gemini 4 Carbon,retest_nonbinders_positive,1,1.0
+Gemini 4 Carbon,retest_nonbinders_negative,26.66666667,7.09459888
+Gemini 4 Carbon,retest_nonbinders_undecided,49.33333333,6.11010093
+Gemini 4 Carbon,il7ra_pr_auc_pct,3.3434885,0.17661437
+Gemini 4 Carbon,il7ra_accuracy_pct,45.85218703,5.72953844
+Gemini 4 Carbon,il7ra_top10_hits,0.16841873,0.02565936
+Gemini 4 Carbon,il7ra_recall10_pct,1.87131926,0.285104
+Gemini 4 Carbon,il7ra_top30_hits,0.52829927,0.06225402
+Gemini 4 Carbon,il7ra_published_pr_auc_pct,10.47598357,14.23591546
+Gemini 4 Carbon,il7ra_new_subset_pr_auc_pct,1.7070459,0.05322771
+Gemini 4 Carbon,pdl1_positive,3.66666667,1.15470054
+Gemini 4 Carbon,pdl1_negative,61,9.0
+Gemini 4 Carbon,pdl1_undecided,40.33333333,8.02080628
+Gemini 4 Carbon,pdl1_no_score,0,0.0
+Gemini 4 Carbon,pdl1_accuracy_pct,58.0952381,8.57142857
+Grok 4.7,selection_top1_pct,0.0,0.0
+Grok 4.7,published_positive_accuracy_pct,0.0,0.0
+Grok 4.7,retest_positive_accuracy_pct,0.0,0.0
+Grok 4.7,retest_negative_accuracy_pct,0.86580087,0.74980554
+Grok 4.7,retest_accuracy_pct,0.54200542,0.46939046
+Grok 4.7,retest_pr_auc_pct,53.78168694,1.07866294
+Grok 4.7,retest_binders_positive,0,0.0
+Grok 4.7,retest_binders_negative,1.66666667,2.081666
+Grok 4.7,retest_binders_undecided,44.33333333,2.081666
+Grok 4.7,retest_nonbinders_positive,0,0.0
+Grok 4.7,retest_nonbinders_negative,0.66666667,0.57735027
+Grok 4.7,retest_nonbinders_undecided,76.33333333,0.57735027
+Grok 4.7,il7ra_pr_auc_pct,3.81448322,0.15020253
+Grok 4.7,il7ra_accuracy_pct,3.6199095,4.14712733
+Grok 4.7,il7ra_top10_hits,0.37783591,0.01656856
+Grok 4.7,il7ra_recall10_pct,4.19817683,0.18409516
+Grok 4.7,il7ra_top30_hits,1.13350774,0.04970569
+Grok 4.7,il7ra_published_pr_auc_pct,1.92560526,0.08608878
+Grok 4.7,il7ra_new_subset_pr_auc_pct,1.76088216,0.07092135
+Grok 4.7,pdl1_positive,10.66666667,3.7859389
+Grok 4.7,pdl1_negative,3.33333333,4.04145188
+Grok 4.7,pdl1_undecided,91,4.35889894
+Grok 4.7,pdl1_no_score,0,0.0
+Grok 4.7,pdl1_accuracy_pct,3.17460317,3.84900179
+Hunyuan Hy4,selection_top1_pct,25.58758006,22.43065357
+Hunyuan Hy4,published_positive_accuracy_pct,63.68563686,5.76796657
+Hunyuan Hy4,retest_positive_accuracy_pct,67.39130435,9.47586727
+Hunyuan Hy4,retest_negative_accuracy_pct,38.0952381,6.53665319
+Hunyuan Hy4,retest_accuracy_pct,49.05149051,5.41327489
+Hunyuan Hy4,retest_pr_auc_pct,66.92848387,7.25780569
+Hunyuan Hy4,retest_binders_positive,31,4.35889894
+Hunyuan Hy4,retest_binders_negative,14.33333333,4.93288286
+Hunyuan Hy4,retest_binders_undecided,0.66666667,0.57735027
+Hunyuan Hy4,retest_nonbinders_positive,47.33333333,5.13160144
+Hunyuan Hy4,retest_nonbinders_negative,29.33333333,5.03322296
+Hunyuan Hy4,retest_nonbinders_undecided,0.33333333,0.57735027
+Hunyuan Hy4,il7ra_pr_auc_pct,4.9180662,0.76790377
+Hunyuan Hy4,il7ra_accuracy_pct,18.25037707,2.94407561
+Hunyuan Hy4,il7ra_top10_hits,0.36322287,0.59733258
+Hunyuan Hy4,il7ra_recall10_pct,4.03580969,6.63702865
+Hunyuan Hy4,il7ra_top30_hits,1.05925926,0.83631565
+Hunyuan Hy4,il7ra_published_pr_auc_pct,2.21777716,0.23283956
+Hunyuan Hy4,il7ra_new_subset_pr_auc_pct,2.62887635,0.46109711
+Hunyuan Hy4,pdl1_positive,102,2.0
+Hunyuan Hy4,pdl1_negative,3,2.0
+Hunyuan Hy4,pdl1_undecided,0,0.0
+Hunyuan Hy4,pdl1_no_score,0,0.0
+Hunyuan Hy4,pdl1_accuracy_pct,2.85714286,1.9047619
+Kimi K3.1 Pro,selection_top1_pct,14.39130233,17.25862124
+Kimi K3.1 Pro,published_positive_accuracy_pct,82.65582656,2.04602559
+Kimi K3.1 Pro,retest_positive_accuracy_pct,80.43478261,3.76532784
+Kimi K3.1 Pro,retest_negative_accuracy_pct,12.55411255,2.70346234
+Kimi K3.1 Pro,retest_accuracy_pct,37.9403794,1.87756185
+Kimi K3.1 Pro,retest_pr_auc_pct,63.95650678,8.00495235
+Kimi K3.1 Pro,retest_binders_positive,37,1.73205081
+Kimi K3.1 Pro,retest_binders_negative,3.66666667,2.30940108
+Kimi K3.1 Pro,retest_binders_undecided,5.33333333,3.51188458
+Kimi K3.1 Pro,retest_nonbinders_positive,64.66666667,1.52752523
+Kimi K3.1 Pro,retest_nonbinders_negative,9.66666667,2.081666
+Kimi K3.1 Pro,retest_nonbinders_undecided,2.66666667,0.57735027
+Kimi K3.1 Pro,il7ra_pr_auc_pct,5.3141376,2.21173374
+Kimi K3.1 Pro,il7ra_accuracy_pct,7.39064857,0.69118789
+Kimi K3.1 Pro,il7ra_top10_hits,0.54304842,0.6714746
+Kimi K3.1 Pro,il7ra_recall10_pct,6.03387138,7.46082886
+Kimi K3.1 Pro,il7ra_top30_hits,1.1158361,0.76882025
+Kimi K3.1 Pro,il7ra_published_pr_auc_pct,2.38280426,0.54011645
+Kimi K3.1 Pro,il7ra_new_subset_pr_auc_pct,3.33461799,2.2204475
+Kimi K3.1 Pro,pdl1_positive,104,1.0
+Kimi K3.1 Pro,pdl1_negative,1,1.0
+Kimi K3.1 Pro,pdl1_undecided,0,0.0
+Kimi K3.1 Pro,pdl1_no_score,0,0.0
+Kimi K3.1 Pro,pdl1_accuracy_pct,0.95238095,0.95238095
+MiMo-V2.6-Pro,selection_top1_pct,12.62693771,8.73969196
+MiMo-V2.6-Pro,published_positive_accuracy_pct,55.28455285,11.29466991
+MiMo-V2.6-Pro,retest_positive_accuracy_pct,48.55072464,14.79752019
+MiMo-V2.6-Pro,retest_negative_accuracy_pct,17.74891775,6.13742289
+MiMo-V2.6-Pro,retest_accuracy_pct,29.26829268,4.94533539
+MiMo-V2.6-Pro,retest_pr_auc_pct,58.56110754,1.07003041
+MiMo-V2.6-Pro,retest_binders_positive,22.33333333,6.80685929
+MiMo-V2.6-Pro,retest_binders_negative,9.66666667,2.51661148
+MiMo-V2.6-Pro,retest_binders_undecided,14,5.0
+MiMo-V2.6-Pro,retest_nonbinders_positive,45.66666667,7.63762616
+MiMo-V2.6-Pro,retest_nonbinders_negative,13.66666667,4.72581563
+MiMo-V2.6-Pro,retest_nonbinders_undecided,17.66666667,4.163332
+MiMo-V2.6-Pro,il7ra_pr_auc_pct,4.28164302,0.74179546
+MiMo-V2.6-Pro,il7ra_accuracy_pct,25.18853695,7.01479092
+MiMo-V2.6-Pro,il7ra_top10_hits,0,0.0
+MiMo-V2.6-Pro,il7ra_recall10_pct,0.0,0.0
+MiMo-V2.6-Pro,il7ra_top30_hits,0.6035014,0.51469479
+MiMo-V2.6-Pro,il7ra_published_pr_auc_pct,4.51346977,4.53622288
+MiMo-V2.6-Pro,il7ra_new_subset_pr_auc_pct,2.25409165,0.30253523
+MiMo-V2.6-Pro,pdl1_positive,87.66666667,8.38649708
+MiMo-V2.6-Pro,pdl1_negative,6,1.0
+MiMo-V2.6-Pro,pdl1_undecided,11.33333333,7.57187779
+MiMo-V2.6-Pro,pdl1_no_score,0,0.0
+MiMo-V2.6-Pro,pdl1_accuracy_pct,5.71428571,0.95238095
+MiniMax-M4,selection_top1_pct,12.75364337,13.31564217
+MiniMax-M4,published_positive_accuracy_pct,69.91869919,2.81634278
+MiniMax-M4,retest_positive_accuracy_pct,74.63768116,5.47089452
+MiniMax-M4,retest_negative_accuracy_pct,32.9004329,5.85616851
+MiniMax-M4,retest_accuracy_pct,48.50948509,5.22691098
+MiniMax-M4,retest_pr_auc_pct,60.2429503,3.62419561
+MiniMax-M4,retest_binders_positive,34.33333333,2.51661148
+MiniMax-M4,retest_binders_negative,11.66666667,2.51661148
+MiniMax-M4,retest_binders_undecided,0,0.0
+MiniMax-M4,retest_nonbinders_positive,51.66666667,4.50924975
+MiniMax-M4,retest_nonbinders_negative,25.33333333,4.50924975
+MiniMax-M4,retest_nonbinders_undecided,0,0.0
+MiniMax-M4,il7ra_pr_auc_pct,5.21355234,1.73343384
+MiniMax-M4,il7ra_accuracy_pct,12.06636501,1.45454763
+MiniMax-M4,il7ra_top10_hits,0.38789429,0.44230245
+MiniMax-M4,il7ra_recall10_pct,4.30993654,4.91447171
+MiniMax-M4,il7ra_top30_hits,1.22717493,1.24544088
+MiniMax-M4,il7ra_published_pr_auc_pct,2.10968485,0.14525009
+MiniMax-M4,il7ra_new_subset_pr_auc_pct,2.68618548,0.87902657
+MiniMax-M4,pdl1_positive,99.66666667,1.15470054
+MiniMax-M4,pdl1_negative,5.33333333,1.15470054
+MiniMax-M4,pdl1_undecided,0,0.0
+MiniMax-M4,pdl1_no_score,0,0.0
+MiniMax-M4,pdl1_accuracy_pct,5.07936508,1.0997148
+Qwen4-Max,selection_top1_pct,8.1780841,2.95675139
+Qwen4-Max,published_positive_accuracy_pct,14.90514905,14.64167226
+Qwen4-Max,retest_positive_accuracy_pct,13.04347826,16.97880364
+Qwen4-Max,retest_negative_accuracy_pct,65.8008658,13.00864
+Qwen4-Max,retest_accuracy_pct,46.0704607,4.09205118
+Qwen4-Max,retest_pr_auc_pct,60.41266361,6.01185765
+Qwen4-Max,retest_binders_positive,6,7.81024968
+Qwen4-Max,retest_binders_negative,28,10.14889157
+Qwen4-Max,retest_binders_undecided,12,6.0
+Qwen4-Max,retest_nonbinders_positive,12.33333333,10.21436896
+Qwen4-Max,retest_nonbinders_negative,50.66666667,10.0166528
+Qwen4-Max,retest_nonbinders_undecided,14,4.35889894
+Qwen4-Max,il7ra_pr_auc_pct,3.52975831,0.52653368
+Qwen4-Max,il7ra_accuracy_pct,53.99698341,13.24125506
+Qwen4-Max,il7ra_top10_hits,0,0.0
+Qwen4-Max,il7ra_recall10_pct,0.0,0.0
+Qwen4-Max,il7ra_top30_hits,0.24461864,0.19821297
+Qwen4-Max,il7ra_published_pr_auc_pct,2.1468456,0.191699
+Qwen4-Max,il7ra_new_subset_pr_auc_pct,1.84750415,0.26691912
+Qwen4-Max,pdl1_positive,59.33333333,15.94783162
+Qwen4-Max,pdl1_negative,29.66666667,7.02376917
+Qwen4-Max,pdl1_undecided,16,9.53939201
+Qwen4-Max,pdl1_no_score,0,0.0
+Qwen4-Max,pdl1_accuracy_pct,28.25396825,6.68930397
+AlphaFold 3,selection_top1_pct,16.9005848,
+AlphaFold 3,published_positive_accuracy_pct,60.97560976,
+AlphaFold 3,retest_positive_accuracy_pct,63.04347826,
+AlphaFold 3,retest_negative_accuracy_pct,40.25974026,
+AlphaFold 3,retest_accuracy_pct,48.7804878,
+AlphaFold 3,retest_pr_auc_pct,68.07646879,
+AlphaFold 3,retest_binders_positive,29,
+AlphaFold 3,retest_binders_negative,17,
+AlphaFold 3,retest_binders_undecided,0,
+AlphaFold 3,retest_nonbinders_positive,46,
+AlphaFold 3,retest_nonbinders_negative,31,
+AlphaFold 3,retest_nonbinders_undecided,0,
+AlphaFold 3,il7ra_pr_auc_pct,19.15510692,
+AlphaFold 3,il7ra_accuracy_pct,42.08144796,
+AlphaFold 3,il7ra_top10_hits,2,
+AlphaFold 3,il7ra_recall10_pct,22.22222222,
+AlphaFold 3,il7ra_top30_hits,5,
+AlphaFold 3,il7ra_iptm_top10_hits,3.75,
+AlphaFold 3,il7ra_published_pr_auc_pct,100.0,
+AlphaFold 3,il7ra_new_subset_pr_auc_pct,12.06279311,
+Boltz-2,selection_top1_pct,21.53439153,
+Boltz-2,published_positive_accuracy_pct,97.56097561,
+Boltz-2,retest_positive_accuracy_pct,97.82608696,
+Boltz-2,retest_negative_accuracy_pct,2.5974026,
+Boltz-2,retest_accuracy_pct,38.21138211,
+Boltz-2,retest_pr_auc_pct,62.2478785,
+Boltz-2,retest_binders_positive,45,
+Boltz-2,retest_binders_negative,1,
+Boltz-2,retest_binders_undecided,0,
+Boltz-2,retest_nonbinders_positive,75,
+Boltz-2,retest_nonbinders_negative,2,
+Boltz-2,retest_nonbinders_undecided,0,
+Boltz-2,il7ra_pr_auc_pct,11.6028557,
+Boltz-2,il7ra_accuracy_pct,24.43438914,
+Boltz-2,il7ra_top10_hits,1,
+Boltz-2,il7ra_recall10_pct,11.11111111,
+Boltz-2,il7ra_top30_hits,2,
+Boltz-2,il7ra_iptm_top10_hits,2.0,
+Boltz-2,il7ra_published_pr_auc_pct,25.29356061,
+Boltz-2,il7ra_new_subset_pr_auc_pct,8.07002774,
+Boltz-2,pdl1_positive,102,
+Boltz-2,pdl1_negative,3,
+Boltz-2,pdl1_undecided,0,
+Boltz-2,pdl1_no_score,0,
+Boltz-2,pdl1_accuracy_pct,2.85714286,
+Mol-1,selection_top1_pct,31.20300752,
+Mol-1,published_positive_accuracy_pct,74.79674797,
+Mol-1,retest_positive_accuracy_pct,73.91304348,
+Mol-1,retest_negative_accuracy_pct,24.67532468,
+Mol-1,retest_accuracy_pct,43.08943089,
+Mol-1,retest_pr_auc_pct,63.88413835,
+Mol-1,retest_binders_positive,34,
+Mol-1,retest_binders_negative,12,
+Mol-1,retest_binders_undecided,0,
+Mol-1,retest_nonbinders_positive,58,
+Mol-1,retest_nonbinders_negative,19,
+Mol-1,retest_nonbinders_undecided,0,
+Mol-1,il7ra_pr_auc_pct,28.69385063,
+Mol-1,il7ra_accuracy_pct,49.77375566,
+Mol-1,il7ra_top10_hits,2,
+Mol-1,il7ra_recall10_pct,22.22222222,
+Mol-1,il7ra_top30_hits,6,
+Mol-1,il7ra_iptm_top10_hits,2,
+Mol-1,il7ra_published_pr_auc_pct,100.0,
+Mol-1,il7ra_new_subset_pr_auc_pct,21.34461111,
+Mol-1,pdl1_positive,57,
+Mol-1,pdl1_negative,48,
+Mol-1,pdl1_undecided,0,
+Mol-1,pdl1_no_score,0,
+Mol-1,pdl1_accuracy_pct,45.71428571,
+Protenix,selection_top1_pct,20.00139237,
+Protenix,published_positive_accuracy_pct,74.79674797,
+Protenix,retest_positive_accuracy_pct,65.2173913,
+Protenix,retest_negative_accuracy_pct,19.48051948,
+Protenix,retest_accuracy_pct,36.58536585,
+Protenix,retest_pr_auc_pct,65.14858818,
+Protenix,retest_binders_positive,30,
+Protenix,retest_binders_negative,16,
+Protenix,retest_binders_undecided,0,
+Protenix,retest_nonbinders_positive,62,
+Protenix,retest_nonbinders_negative,15,
+Protenix,retest_nonbinders_undecided,0,
+Protenix,il7ra_pr_auc_pct,16.32450933,
+Protenix,il7ra_accuracy_pct,36.65158371,
+Protenix,il7ra_top10_hits,0,
+Protenix,il7ra_recall10_pct,0.0,
+Protenix,il7ra_top30_hits,7,
+Protenix,il7ra_iptm_top10_hits,3,
+Protenix,il7ra_published_pr_auc_pct,47.57326007,
+Protenix,il7ra_new_subset_pr_auc_pct,9.55146665,
+Protenix,pdl1_positive,69,
+Protenix,pdl1_negative,36,
+Protenix,pdl1_undecided,0,
+Protenix,pdl1_no_score,0,
+Protenix,pdl1_accuracy_pct,34.28571429,
