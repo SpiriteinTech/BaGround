@@ -2,7 +2,7 @@
 
 **Benchmarking large language models for antibody binding prediction with BaGround**
 
-[Reproduce the results](#reproduce-the-results) · [Tasks and data](#tasks-and-data) · [Model answers](#what-the-models-said) · [Run a prompt](docs/inference.md) · [Noncommercial use](#license)
+[Paper (PDF)](https://arxiv.org/pdf/2612.21346) · [Cite BaGround](#citation) · [Reproduce the results](#reproduce-the-results) · [Tasks and data](#tasks-and-data) · [Model answers](#what-the-models-said) · [Run a prompt](docs/inference.md) · [Noncommercial use](#license)
 
 BaGround evaluates 12 general-purpose language models and specialist protein folding models on antibody screening across 136 targets. The benchmark follows candidates from public patent records through independent retests of published designs and blinded experimental screens.
 
@@ -101,6 +101,26 @@ The binding tasks cover 114 POISK and 23 AbGround targets, with PD-L1 shared. Th
 
 - [POISK dataset](https://doi.org/10.5281/zenodo.21775623) and [benchmark paper](https://doi.org/10.64898/2026.10.24.761513). The [data notes](docs/poisk.md#data-attribution) describe how the patent records and original units were used.
 - [AbGround experimental data](https://github.com/SpiriteinTech/AbGround) and [study report](https://doi.org/10.64898/2026.11.30.770269). The [panel definitions](docs/abground.md) document assay outcomes and structural score coverage.
+
+## Citation
+
+If you use BaGround, please cite [our paper on arXiv](https://arxiv.org/abs/2612.21346). [Download BibTeX](https://arxiv.org/bibtex/2612.21346)
+
+```bibtex
+@misc{tan2026benchmarkinglargelanguagemodels,
+  title={Benchmarking large language models for antibody binding prediction with BaGround},
+  author={Yang Tan and Gangyu Sun and Fan Jiang and Dongxin Ye and Jiajun Yu and
+        Jin Su and Juncheng Qian and Yukun Zhang and Zhixing Zhang and Bozitao Zhong and
+        Qijia Tian and Zijie Huang and Fang Wu and Lei Bai and Weiran Huang and
+        Tianfan Fu and Yu Kang and Tianlei Ying and Stan Z. Li and Liang Hong and
+        Nanqing Dong and Yuanxi Yu},
+  year={2026},
+  eprint={2612.21346},
+  archivePrefix={arXiv},
+  primaryClass={q-bio.BM},
+  url={https://arxiv.org/abs/2612.21346},
+}
+```
 
 ## License
 
